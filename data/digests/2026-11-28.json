@@ -1,0 +1,378 @@
+{
+  "date": "2026-11-28",
+  "topic": "Tekoäly Suomessa",
+  "summary": [
+    "Datakeskusyhtiö Kuopiossa kohtaa kritiikkiä ympäristölupaprosessin kiirehtimisestä, mikä korostaa datakeskusten ympäristövaikutuksia ja paikallisten asukkaiden vastustusta.",
+    "Helsingin yliopiston tekoälykurssi, joka on saavuttanut suuren suosion, laajenee tavoitteena opettaa tekoälyn perusteet prosentille maailman väestöstä.",
+    "OpenAI on haastanut Applen oikeuteen liikesalaisuuksien varastamisesta, mikä voi vaikuttaa merkittävästi tekoälyalan kilpailutilanteeseen ja innovaatioihin."
+  ],
+  "top_signals": [
+    {
+      "title": "Yhtiö haluaa datakeskuksen Kuopioon nopealla aikataululla – viranomaiset kritisoivat hoppua ympäristöluvan saamiseksi",
+      "lead": "Datakeskusyhtiö on varannut osan teollisuusalueesta. Asukkaat eivät halua datakeskusta naapuriinsa. Kaupungin viranomaiset pitävät yva-ohjelmaa puutteellisena.",
+      "link": "https://yle.fi/a/74-20258401?origin=rss",
+      "outlet": "Yle",
+      "outlets": [
+        "Yle"
+      ],
+      "outlet_count": 1,
+      "relevance": 2,
+      "finland_link": true,
+      "signal_type": "crisis",
+      "tone": "critical",
+      "stakeholders": [
+        "datakeskusyhtiö",
+        "Kuopio",
+        "kaupungin viranomaiset",
+        "asukkaat"
+      ],
+      "why_care": "Kohdistaa huomion datakeskusten ympäristövaikutuksiin ja paikallisten asukkaiden vastustukseen."
+    },
+    {
+      "title": "Datakeskukset | Datakeskukset ovat Suomelle mahdollisuus huolellisesti toteutettuina",
+      "lead": "Kun datakeskus tuo mukanaan uutta tuotantoa ja joustoa, se muuttuu ongelmasta ratkaisuksi.",
+      "link": "https://www.hs.fi/mielipide/art-2000012437119.html",
+      "outlet": "Helsingin Sanomat",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 2,
+      "finland_link": true,
+      "signal_type": "trend",
+      "tone": "positive",
+      "stakeholders": [],
+      "why_care": "Korostaa datakeskusten potentiaalia Suomen taloudelle ja infrastruktuurille."
+    },
+    {
+      "title": "Koulu | Helsingin yliopiston kaikkien aikojen suosituin kurssi saa jatkoa – järjestäjien tavoitteena opettaa tekoälyn perusteet prosentille maailman väestöstä",
+      "lead": "Building AI on maksuton ja kaikille avoin verkkokurssi.",
+      "link": "https://www.hs.fi/teknologia/art-2000006676205.html",
+      "outlet": "Helsingin Sanomat",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 2,
+      "finland_link": true,
+      "signal_type": "launch",
+      "tone": "positive",
+      "stakeholders": [
+        "Helsingin yliopisto"
+      ],
+      "why_care": "Kurssi edistää tekoälyn osaamista laajasti ja voi vaikuttaa tulevaisuuden työmarkkinoihin."
+    },
+    {
+      "title": "Yle: Datakeskus uhkaa Kyllikki Saaren suohautaa",
+      "lead": "Kyllikki Saaren suohauta sijaitsee Isojoella.",
+      "link": "https://www.is.fi/kotimaa/art-2000012443503.html",
+      "outlet": "Ilta-Sanomat",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 2,
+      "finland_link": true,
+      "signal_type": "crisis",
+      "tone": "critical",
+      "stakeholders": [
+        "Yle",
+        "Kyllikki Saari"
+      ],
+      "why_care": "Tuo esiin datakeskusten ympäristövaikutukset ja niiden mahdolliset konfliktit luonnonsuojelun kanssa."
+    },
+    {
+      "title": "Tekoälyn käyttäminen suomeksi kuluttaa enemmän laskentaa – tehokäyttäjät siirtyneet kommunikoimaan luolamiesten tyylillä",
+      "lead": "Ruotsalaisen tekoäly-yrityksen selvityksen mukaan suomeksi kirjoitettu teksti kuluttaa tokeneita jopa kaksi kertaa enemmän kuin englannin kielellä.",
+      "link": "https://yle.fi/a/74-20259080?origin=rss",
+      "outlet": "Yle",
+      "outlets": [
+        "Yle"
+      ],
+      "outlet_count": 1,
+      "relevance": 2,
+      "finland_link": false,
+      "signal_type": "research",
+      "tone": "neutral",
+      "stakeholders": [
+        "ruotsalainen tekoäly-yritys"
+      ],
+      "why_care": "Tutkimus tuo esiin kielen vaikutuksen tekoälyn käytön tehokkuuteen, mikä voi vaikuttaa suomalaisten yritysten tekoälystrategioihin."
+    },
+    {
+      "title": "Nvidia | FT: Nvidia keskeyttää sirujensa myynnin Kaakkois-Aasiaan",
+      "lead": "Tekoälysirujen myynnin keskeytyksellä voi olla valtavia vaikutuksia Nvidian ja koko tekoälyteollisuuden kehitykseen.",
+      "link": "https://www.hs.fi/visio/art-2000012438805.html",
+      "outlet": "Helsingin Sanomat",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 2,
+      "finland_link": false,
+      "signal_type": "crisis",
+      "tone": "neutral",
+      "stakeholders": [
+        "Nvidia"
+      ],
+      "why_care": "Keskeytys voi vaikuttaa merkittävästi tekoälyteollisuuden kehitykseen ja markkinoihin."
+    },
+    {
+      "title": "Teko­äly | Tutkimus: Teko­äly tunnisti vakavasti sairaita potilaita pelkästä valo­kuvasta",
+      "lead": "Kööpenhaminan yliopiston tutkijoiden tekoälymalli tunnisti vakavasti sairaita potilaita pelkästä valokuvasta.",
+      "link": "https://www.hs.fi/tiede/art-2000012443213.html",
+      "outlet": "Helsingin Sanomat",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 2,
+      "finland_link": false,
+      "signal_type": "research",
+      "tone": "neutral",
+      "stakeholders": [
+        "Kööpenhaminan yliopisto"
+      ],
+      "why_care": "Tutkimus tuo esiin tekoälyn mahdollisuudet terveydenhuollossa ja potilaiden tunnistamisessa."
+    },
+    {
+      "title": "Supertekoälyä kehittävä yhtiö paljasti: Tappokytkintä ei ole",
+      "lead": "Tekoäly voi pian kehittää itse itseään ja tehdä tieteellisiä läpimurtoja täysin itsenäisesti, uskoo huippututkija Richard Socher. Socher paljasti myös, ettei hänen yhtiöllään ole vielä tekoälyn hätäsammutuskytkintä.",
+      "link": "https://www.tekniikkatalous.fi/uutiset/a/4d023241-d336-4e11-acc3-8c6c41624527?utm_source=rss",
+      "outlet": "Tekniikka&Talous",
+      "outlets": [
+        "Tekniikka&Talous"
+      ],
+      "outlet_count": 1,
+      "relevance": 2,
+      "finland_link": false,
+      "signal_type": "opinion",
+      "tone": "neutral",
+      "stakeholders": [
+        "Richard Socher"
+      ],
+      "why_care": "Herättää kysymyksiä tekoälyn hallinnasta ja turvallisuudesta tulevaisuudessa."
+    },
+    {
+      "title": "Tutkimus: Tekoäly tunnistaa kuolemansairaat ihmiset",
+      "lead": "Tekoälymalli tunnistaa vakavasti sairaat potilaat valokuvista.",
+      "link": "https://www.is.fi/ulkomaat/art-2000012443489.html",
+      "outlet": "Ilta-Sanomat",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 2,
+      "finland_link": false,
+      "signal_type": "research",
+      "tone": "neutral",
+      "stakeholders": [],
+      "why_care": "Tutkimus tuo esiin tekoälyn mahdollisuudet terveydenhuollossa ja potilaiden tunnistamisessa."
+    },
+    {
+      "title": "Tekoäly­jättien työntekijöiltä hätä­huuto",
+      "lead": "Uusimmat mallit kammottavat monia niiden parissa työskenteleviä, Axios kertoo.",
+      "link": "https://www.is.fi/digitoday/art-2000012436622.html",
+      "outlet": "Ilta-Sanomat",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 2,
+      "finland_link": false,
+      "signal_type": "opinion",
+      "tone": "critical",
+      "stakeholders": [],
+      "why_care": "Tuo esiin tekoälyn kehityksen aiheuttamat huolenaiheet työntekijöiden keskuudessa."
+    }
+  ],
+  "other_signals": [
+    {
+      "title": "Susanna pelkää irtisanomista: ”Tehtäväni on opettaa tekoälyä tekemään työni, jotta minulle voidaan antaa potkut”",
+      "lead": "Asiantuntijoiden mukaan tekoäly on lisännyt uudelleenkouluttautumisen tarvetta.",
+      "link": "https://yle.fi/a/74-20253386?origin=rss",
+      "outlet": "Yle",
+      "outlets": [
+        "Yle"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": true,
+      "signal_type": "opinion",
+      "tone": "neutral",
+      "stakeholders": [
+        "Susanna"
+      ],
+      "why_care": "Kuvastaa tekoälyn vaikutusta työmarkkinoihin ja työntekijöiden pelkoja irtisanomisista."
+    },
+    {
+      "title": "HS Irlannissa | Irlantilaiset tietävät jo, mitä data­keskus­­buumista seuraa Suomelle",
+      "lead": "Kiihkeä datakeskusbuumi on tuonut Irlantiin 15 miljardin euron investoinnit, mutta sähkö on EU:n kalleinta. Nyt paikalliset kysyvät, vastaavatko hyödyt haittoja.",
+      "link": "https://www.hs.fi/politiikka/art-2000012383127.html",
+      "outlet": "Helsingin Sanomat",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": true,
+      "signal_type": "trend",
+      "tone": "neutral",
+      "stakeholders": [
+        "Irlanti",
+        "EU"
+      ],
+      "why_care": "Keskustelu datakeskusten hyödyistä ja haitoista voi vaikuttaa Suomen tuleviin investointipäätöksiin ja sääntelyyn."
+    },
+    {
+      "title": "Katso podcast | Miksi autistit ovat parempia kuin tekoäly?",
+      "lead": "Katso, miten Daria Satkovskaia kertoo Tyypittelemättä-podcastissa fenomenaalisesta tietoisuudesta.",
+      "link": "https://www.hs.fi/kuuntele/art-2000012408453.html",
+      "outlet": "Helsingin Sanomat",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": true,
+      "signal_type": "opinion",
+      "tone": "neutral",
+      "stakeholders": [
+        "Daria Satkovskaia"
+      ],
+      "why_care": "Herättää keskustelua tekoälyn ja ihmisten vertailusta erityisesti autististen henkilöiden näkökulmasta."
+    },
+    {
+      "title": "Tutkijat opettivat tekoälyn matkimaan kitaran säröääniä lähes täydellisesti, mutta HS:n musiikkitoimittaja kuuli silti eron – Testaa, tunnistatko aidon äänen",
+      "lead": "Isot ja painavat kitaravahvistimet voivat jäädä pian tarpeettomiksi.",
+      "link": "https://www.hs.fi/teknologia/art-2000006407303.html",
+      "outlet": "Helsingin Sanomat",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": true,
+      "signal_type": "research",
+      "tone": "neutral",
+      "stakeholders": [],
+      "why_care": "Tutkimus tuo esiin tekoälyn kyvyt musiikin tuotannossa ja sen mahdolliset vaikutukset instrumenttien käyttöön."
+    },
+    {
+      "title": "Open AI haastoi Applen vuorostaan oikeuteen liikesalaisuuksien varastamisesta",
+      "lead": "Apple haastoi heinäkuussa oikeuteen Open AI:n ja kaksi entistä työntekijäänsä oikeuteen liikesalaisuuksien varastamisesta.",
+      "link": "https://yle.fi/a/74-20259513?origin=rss",
+      "outlet": "Yle",
+      "outlets": [
+        "Yle"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": false,
+      "signal_type": "crisis",
+      "tone": "critical",
+      "stakeholders": [
+        "Open AI",
+        "Apple"
+      ],
+      "why_care": "Oikeusriita liikesalaisuuksista voi vaikuttaa merkittävästi tekoälyalan kilpailutilanteeseen ja innovaatioihin."
+    },
+    {
+      "title": "Tekoäly | Kone antaa ihmiselle supervoimia myös journalismissa",
+      "lead": "Tekoälyn avustamat matematiikan läpimurrot kertovat, että muuallekin yhteiskuntaan on tulossa isoja muutoksia.",
+      "link": "https://www.hs.fi/nakemys/art-2000012436968.html",
+      "outlet": "Helsingin Sanomat",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": false,
+      "signal_type": "trend",
+      "tone": "neutral",
+      "stakeholders": [],
+      "why_care": "Artikkeli nostaa esiin tekoälyn mahdollisuudet ja vaikutukset journalismissa, mikä voi muuttaa alan toimintatapoja."
+    },
+    {
+      "title": "Teknologia­yhtiöt | OpenAI haastoi Applen oikeuteen",
+      "lead": "Kyseessä on vastakanne Applen kesällä tekemään kanteeseen. Molemmat yhtiöt syyttävät toisiaan liikesalaisuuksien varastamisesta.",
+      "link": "https://www.hs.fi/visio/art-2000012443707.html",
+      "outlet": "Helsingin Sanomat",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": false,
+      "signal_type": "crisis",
+      "tone": "neutral",
+      "stakeholders": [
+        "OpenAI",
+        "Apple"
+      ],
+      "why_care": "Oikeusriita voi vaikuttaa tekoälyn kehitykseen ja liiketoimintakäytäntöihin alan yrityksissä."
+    },
+    {
+      "title": "Nvidian Jensen Huang rikastui päivässä 34 000 000 000 dollarilla",
+      "lead": "Nvidian hallitus kutsui Huangin nopeasti takaisin yhtiön johtoon presidentti Donald Trumpin tuella.",
+      "link": "https://www.tekniikkatalous.fi/uutiset/a/e454e27a-1043-44a8-b0d9-c1c469097124?utm_source=rss",
+      "outlet": "Tekniikka&Talous",
+      "outlets": [
+        "Tekniikka&Talous"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": false,
+      "signal_type": "trend",
+      "tone": "neutral",
+      "stakeholders": [
+        "Nvidia",
+        "Jensen Huang",
+        "Donald Trump"
+      ],
+      "why_care": "Nostaa esiin tekoälyn taloudelliset vaikutukset ja suurten teknologiayritysten johtajien merkityksen markkinoilla."
+    },
+    {
+      "title": "OpenAI haastoi Applen oikeuteen, syyttää liike­salaisuuksien varastamisesta",
+      "lead": "Kyseessä on vastakanne Applen kesällä tekemään kanteeseen.",
+      "link": "https://www.is.fi/digitoday/art-2000012443708.html",
+      "outlet": "Ilta-Sanomat",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": false,
+      "signal_type": "crisis",
+      "tone": "critical",
+      "stakeholders": [
+        "OpenAI",
+        "Apple"
+      ],
+      "why_care": "Oikeusriita voi vaikuttaa merkittävästi tekoälyalan kilpailutilanteeseen ja innovaatioihin."
+    },
+    {
+      "title": "Nyt tuli jäätävä ennuste siitä, mihin tekoäly pystyy jo ensi vuonna",
+      "lead": "Ensi vuonna voi rytistä.",
+      "link": "https://www.is.fi/digitoday/tietoturva/art-2000012431064.html",
+      "outlet": "Ilta-Sanomat",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": false,
+      "signal_type": "trend",
+      "tone": "neutral",
+      "stakeholders": [],
+      "why_care": "Tuo esiin tekoälyn kehityksen nopeuden ja sen mahdolliset vaikutukset tulevaisuudessa."
+    }
+  ],
+  "stats": {
+    "feeds": 11,
+    "items_fetched": 513,
+    "signals": 20,
+    "classifier_model": "gpt-4o-mini",
+    "summary_model": "gpt-4o"
+  }
+}
