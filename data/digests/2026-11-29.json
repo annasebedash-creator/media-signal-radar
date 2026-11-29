@@ -1,0 +1,242 @@
+{
+  "date": "2026-11-29",
+  "topic": "Tekoäly Suomessa",
+  "summary": [
+    "Helsingin yliopiston suosittu tekoälykurssi jatkuu, ja sen tavoitteena on opettaa tekoälyn perusteet prosentille maailman väestöstä.",
+    "Nvidia keskeyttää sirujensa myynnin Kaakkois-Aasiaan, mikä voi vaikuttaa merkittävästi tekoälyteollisuuden kehitykseen ja markkinoihin.",
+    "Tekoälybotit aiheuttavat haasteita ravintola-alalla tekemällä massiivisia määriä pöytävarauksia, mikä herättää huolta alan toimijoissa."
+  ],
+  "top_signals": [
+    {
+      "title": "Koulu | Helsingin yliopiston kaikkien aikojen suosituin kurssi saa jatkoa – järjestäjien tavoitteena opettaa tekoälyn perusteet prosentille maailman väestöstä",
+      "lead": "Building AI on maksuton ja kaikille avoin verkkokurssi.",
+      "link": "https://www.hs.fi/teknologia/art-2000006676205.html",
+      "outlet": "Helsingin Sanomat",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 2,
+      "finland_link": true,
+      "signal_type": "launch",
+      "tone": "positive",
+      "stakeholders": [
+        "Helsingin yliopisto"
+      ],
+      "why_care": "Kurssi edistää tekoälyn osaamista laajasti ja voi vaikuttaa tulevaisuuden työmarkkinoihin Suomessa."
+    },
+    {
+      "title": "Nvidia | FT: Nvidia keskeyttää sirujensa myynnin Kaakkois-Aasiaan",
+      "lead": "Tekoälysirujen myynnin keskeytyksellä voi olla valtavia vaikutuksia Nvidian ja koko tekoälyteollisuuden kehitykseen.",
+      "link": "https://www.hs.fi/visio/art-2000012438805.html",
+      "outlet": "Helsingin Sanomat",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 2,
+      "finland_link": false,
+      "signal_type": "crisis",
+      "tone": "neutral",
+      "stakeholders": [
+        "Nvidia"
+      ],
+      "why_care": "Keskeytys voi vaikuttaa merkittävästi tekoälyteollisuuden kehitykseen ja markkinoihin."
+    },
+    {
+      "title": "Tekoäly on liitetty lukuisiin itsemurhiin – psykologi järkyttyi testissä",
+      "lead": "Tekoäly on liitetty maailmalla jo useisiin itsemurhiin. Viikoittain yli miljoona ihmistä näyttää itsetuhoisuuden merkkejä keskustellessaan ChatGPT:n kanssa. Mutta miten hyvin se tunnistaa itsetuhoisen käyttäytymisen?",
+      "link": "https://www.is.fi/kotimaa/art-2000012260880.html",
+      "outlet": "Ilta-Sanomat",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 2,
+      "finland_link": false,
+      "signal_type": "crisis",
+      "tone": "critical",
+      "stakeholders": [],
+      "why_care": "Tuo esiin tekoälyn mahdolliset maineriskit ja sen vaikutukset käyttäjien hyvinvointiin."
+    },
+    {
+      "title": "Tekoäly­jättien työntekijöiltä hätä­huuto",
+      "lead": "Uusimmat mallit kammottavat monia niiden parissa työskenteleviä, Axios kertoo.",
+      "link": "https://www.is.fi/digitoday/art-2000012436622.html",
+      "outlet": "Ilta-Sanomat",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 2,
+      "finland_link": false,
+      "signal_type": "opinion",
+      "tone": "critical",
+      "stakeholders": [],
+      "why_care": "Tuo esiin työntekijöiden huolen tekoälyn kehityksen eettisistä ja turvallisuuskysymyksistä."
+    }
+  ],
+  "other_signals": [
+    {
+      "title": "Yksi Jyväskylän yliopiston koulutusala palaa ensi vuonna pääsykokeissa takaisin kynään ja paperiin",
+      "lead": "Joissakin korkeakouluissa on palattu perinteisiin työvälineisiin tekoälyyn liittyvän vilpin ehkäisemiseksi.",
+      "link": "https://yle.fi/a/74-20259126?origin=rss",
+      "outlet": "Yle",
+      "outlets": [
+        "Yle"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": true,
+      "signal_type": "trend",
+      "tone": "neutral",
+      "stakeholders": [
+        "Jyväskylän yliopisto"
+      ],
+      "why_care": "Korkeakoulujen päätökset palata perinteisiin työvälineisiin voivat vaikuttaa tekoälyn käyttöön ja sen sääntelyyn koulutuksessa."
+    },
+    {
+      "title": "HS Irlannissa | Irlantilaiset tietävät jo, mitä data­keskus­­buumista seuraa Suomelle",
+      "lead": "Kiihkeä datakeskusbuumi on tuonut Irlantiin 15 miljardin euron investoinnit, mutta sähkö on EU:n kalleinta. Nyt paikalliset kysyvät, vastaavatko hyödyt haittoja.",
+      "link": "https://www.hs.fi/politiikka/art-2000012383127.html",
+      "outlet": "Helsingin Sanomat",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": true,
+      "signal_type": "trend",
+      "tone": "neutral",
+      "stakeholders": [
+        "Irlanti",
+        "EU"
+      ],
+      "why_care": "Keskustelu datakeskusten hyödyistä ja haitoista voi vaikuttaa Suomen tuleviin investointipäätöksiin ja sääntelyyn."
+    },
+    {
+      "title": "Tutkijat opettivat tekoälyn matkimaan kitaran säröääniä lähes täydellisesti, mutta HS:n musiikkitoimittaja kuuli silti eron – Testaa, tunnistatko aidon äänen",
+      "lead": "Isot ja painavat kitaravahvistimet voivat jäädä pian tarpeettomiksi.",
+      "link": "https://www.hs.fi/teknologia/art-2000006407303.html",
+      "outlet": "Helsingin Sanomat",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": true,
+      "signal_type": "research",
+      "tone": "neutral",
+      "stakeholders": [
+        "Helsingin Sanomat"
+      ],
+      "why_care": "Tutkimus tuo esiin tekoälyn kyvyt musiikkiteollisuudessa ja sen mahdolliset vaikutukset perinteisiin instrumentteihin."
+    },
+    {
+      "title": "Tekoäly | Tekoälybotit alkoivat tehdä ravintolavarauksia, Britanniassa ja Yhdysvalloissa havahduttu ongelmaan",
+      "lead": "Tekoälybotit ruuhkauttavat ravintoloiden varausjärjestelmiä Britanniassa ja Yhdysvalloissa.",
+      "link": "https://www.hs.fi/maailma/art-2000012444734.html",
+      "outlet": "Helsingin Sanomat",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": false,
+      "signal_type": "trend",
+      "tone": "neutral",
+      "stakeholders": [],
+      "why_care": "Tuo esiin tekoälybotteihin liittyvät haasteet ja niiden vaikutukset ravintola-alalla."
+    },
+    {
+      "title": "Sijoittaminen | ”Tunnelma on selvästi normaalia synkempi” – todistammeko pörssi­kuplan puhkeamista?",
+      "lead": "Markkinoilla on nyt samanlaisia merkkejä kuin vuosituhannen vaihteen it-kuplassa. Onko tekoälykupla viimein puhjennut vai oliko sitä edes olemassa?",
+      "link": "https://www.hs.fi/visio/art-2000012439204.html",
+      "outlet": "Helsingin Sanomat",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": false,
+      "signal_type": "trend",
+      "tone": "neutral",
+      "stakeholders": [],
+      "why_care": "Keskustelu tekoälykuplasta voi vaikuttaa sijoittajien luottamukseen ja markkinoiden kehitykseen."
+    },
+    {
+      "title": "Tekoäly | Kone antaa ihmiselle supervoimia myös journalismissa",
+      "lead": "Tekoälyn avustamat matematiikan läpimurrot kertovat, että muuallekin yhteiskuntaan on tulossa isoja muutoksia.",
+      "link": "https://www.hs.fi/nakemys/art-2000012436968.html",
+      "outlet": "Helsingin Sanomat",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": false,
+      "signal_type": "trend",
+      "tone": "neutral",
+      "stakeholders": [],
+      "why_care": "Tuo esiin tekoälyn mahdollisuudet ja haasteet journalismissa ja laajemmassa yhteiskunnassa."
+    },
+    {
+      "title": "Tekoälybotit alkoivat tehdä massiivisia määriä pöytävarauksia – ravintoloitsijat helisemässä",
+      "lead": "Tekoälybotit aiheuttavat ongelmia ravintoloille Britanniassa ja Yhdysvalloissa.",
+      "link": "https://www.is.fi/digitoday/art-2000012444738.html",
+      "outlet": "Ilta-Sanomat",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": false,
+      "signal_type": "crisis",
+      "tone": "critical",
+      "stakeholders": [],
+      "why_care": "Tuo esiin tekoälyn aiheuttamat haasteet ja riskit ravintola-alalla."
+    },
+    {
+      "title": "OpenAI haastoi Applen oikeuteen, syyttää liike­salaisuuksien varastamisesta",
+      "lead": "Kyseessä on vastakanne Applen kesällä tekemään kanteeseen.",
+      "link": "https://www.is.fi/digitoday/art-2000012443708.html",
+      "outlet": "Ilta-Sanomat",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": false,
+      "signal_type": "crisis",
+      "tone": "neutral",
+      "stakeholders": [
+        "OpenAI",
+        "Apple"
+      ],
+      "why_care": "Oikeusriita voi vaikuttaa tekoälyn kehitykseen ja liiketoimintamalleihin."
+    },
+    {
+      "title": "Nyt tuli jäätävä ennuste siitä, mihin tekoäly pystyy jo ensi vuonna",
+      "lead": "Ensi vuonna voi rytistä.",
+      "link": "https://www.is.fi/digitoday/tietoturva/art-2000012431064.html",
+      "outlet": "Ilta-Sanomat",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": false,
+      "signal_type": "trend",
+      "tone": "neutral",
+      "stakeholders": [],
+      "why_care": "Tuo esiin tekoälyn kehityksen mahdollisuuksia ja haasteita tulevaisuudessa."
+    }
+  ],
+  "stats": {
+    "feeds": 11,
+    "items_fetched": 511,
+    "signals": 13,
+    "classifier_model": "gpt-4o-mini",
+    "summary_model": "gpt-4o"
+  }
+}
