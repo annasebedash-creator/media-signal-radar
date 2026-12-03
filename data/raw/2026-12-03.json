@@ -1,0 +1,384 @@
+{
+  "date": "2026-12-03",
+  "fetched_at": "2026-12-03T03:57:39+02:00",
+  "topic": "Tekoäly Suomessa",
+  "feeds": {
+    "Yle / Pääuutiset": {
+      "ok": true,
+      "items": 12
+    },
+    "Yle / Tuoreimmat": {
+      "ok": true,
+      "items": 20
+    },
+    "Helsingin Sanomat / Tuoreimmat": {
+      "ok": true,
+      "items": 98
+    },
+    "Helsingin Sanomat / Teknologia": {
+      "ok": true,
+      "items": 100
+    },
+    "Kauppalehti / Pääuutiset": {
+      "ok": true,
+      "items": 10
+    },
+    "Tekniikka&Talous / Uutiset": {
+      "ok": true,
+      "items": 10
+    },
+    "MTV Uutiset / Uusimmat": {
+      "ok": true,
+      "items": 20
+    },
+    "Iltalehti / Uutiset": {
+      "ok": true,
+      "items": 20
+    },
+    "Iltalehti / Digiuutiset": {
+      "ok": true,
+      "items": 20
+    },
+    "Ilta-Sanomat / Tuoreimmat": {
+      "ok": true,
+      "items": 100
+    },
+    "Ilta-Sanomat / Digitoday": {
+      "ok": true,
+      "items": 100
+    }
+  },
+  "totals": {
+    "items_fetched": 510,
+    "items_matched": 25,
+    "signals": 22
+  },
+  "signals": [
+    {
+      "outlet": "Yle",
+      "feed": "Pääuutiset",
+      "title": "Valiokunnan puheenjohtaja: Nvidian johtoryhmän jäsenen lausunnoissa ristiriitaa Huangin kertoman kanssa",
+      "lead": "Edustajainhuoneen ulkoasiainvaliokunnan puheenjohtajan mukaan Nvidian varatoimitusjohtaja Teter oli kuulemisessaan paljon avoimempi kuin toimitusjohtaja Huang.",
+      "link": "https://yle.fi/a/74-20260299?origin=rss",
+      "published": "2026-12-03T01:25:45Z",
+      "keyword": "nvidia",
+      "outlets": [
+        "Yle"
+      ],
+      "outlet_count": 1,
+      "duplicates": [
+        {
+          "outlet": "Yle",
+          "title": "Valiokunnan puheenjohtaja: Nvidian johtoryhmän jäsenen lausunnoissa ristiriitaa Huangin kertoman kanssa",
+          "link": "https://yle.fi/a/74-20260299?origin=rss"
+        }
+      ]
+    },
+    {
+      "outlet": "Yle",
+      "feed": "Pääuutiset",
+      "title": "Tällaisia drooneja Patria kehittää nyt – tehdasta rakennetaan salaisessa paikassa",
+      "lead": "Patria esitteli uusia droonijärjestelmiä Suomessa yhdessä ukrainalaisen General Cherryn ja suomalaisen tekoäly-yhtiö NestAI:n kanssa.",
+      "link": "https://yle.fi/a/74-20260255?origin=rss",
+      "published": "2026-12-02T16:33:50Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Yle"
+      ],
+      "outlet_count": 1,
+      "duplicates": [
+        {
+          "outlet": "Yle",
+          "title": "Tällaisia drooneja Patria kehittää nyt – droonitehtaan rakentaminen on jo pitkällä salaisessa paikassa",
+          "link": "https://yle.fi/a/74-20260255?origin=rss"
+        }
+      ]
+    },
+    {
+      "outlet": "Yle",
+      "feed": "Tuoreimmat",
+      "title": "Nvidian toimitusjohtajan Jensen Huangin kuulemiset jatkuvat",
+      "lead": "Kohua on herättänyt Huangin suhde Kiinan vakoojaksi epäiltyyn naiseen ja epäily siitä, että yhtiön tekoälysiruja olisi päätynyt Kiinaan vastoin vientirajoituksia.",
+      "link": "https://yle.fi/a/74-20260298?origin=rss",
+      "published": "2026-12-03T00:29:23Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Yle"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Helsingin Sanomat",
+      "feed": "Tuoreimmat",
+      "title": "Tekoäly | Tekoäly ei saa korvata inhimillisyyttä",
+      "lead": "Esimerkiksi toimeentulotukea koskevat päätökset vaativat yksilöllistä harkintaa ja elämäntilanteen ymmärtämistä.",
+      "link": "https://www.hs.fi/mielipide/art-2000012426636.html",
+      "published": "2026-12-03T00:00:00Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Helsingin Sanomat",
+      "feed": "Tuoreimmat",
+      "title": "Datakeskukset | Data­keskuksista pitää tehdä Suomen valttikortti",
+      "lead": "Selkeällä kansallisella ohjelmalla voidaan varmistaa, etteivät datakeskusten rakentajat hyödy kohtuuttomasti Suomen edullisesta toimintaympäristöstä.",
+      "link": "https://www.hs.fi/nakemys/art-2000012450096.html",
+      "published": "2026-12-02T17:15:00Z",
+      "keyword": "datakeskus",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Helsingin Sanomat",
+      "feed": "Tuoreimmat",
+      "title": "Tekoäly | Nuoret tyrmäävät tekoälyllä tehdyt mainokset Helsingissä ”naurettavina”",
+      "lead": "Moni nuori aikuinen tyrmää tekoälyn käytön ruokalistoissa, mainoksissa ja musiikissa. He ovat huolissaan työpaikkojen ja taiteen puolesta.",
+      "link": "https://www.hs.fi/helsinki/art-2000012444176.html",
+      "published": "2026-12-02T17:03:00Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Helsingin Sanomat",
+      "feed": "Tuoreimmat",
+      "title": "Tekoäly | Olen kyllästynyt tekoälyllä tehtyihin mainoksiin",
+      "lead": "Voisiko yrityksillä olla jokin Joutsenmerkin tai Avainlipun kaltainen tunnus, jolla kuluttajalle kerrotaan mainonnan nojaavan täysin ihmisen ajatustyöhön?",
+      "link": "https://www.hs.fi/mielipide/art-2000012442877.html",
+      "published": "2026-12-02T14:45:00Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Helsingin Sanomat",
+      "feed": "Tuoreimmat",
+      "title": "Nvidia-kohu | ”En muista” ja ”en tiedä”, vastaili Jensen Huang kongressin 12-tuntisessa grillauksessa",
+      "lead": "Sirujätti Nvidian toimitusjohtaja Jensen Huang kiistää luovuttaneensa arkaluonteisia tietoja Alice Huangille, jonka epäillään vakoilleen Nvidiaa Kiinan hyväksi.",
+      "link": "https://www.hs.fi/visio/art-2000012450715.html",
+      "published": "2026-12-02T06:07:00Z",
+      "keyword": "nvidia",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Helsingin Sanomat",
+      "feed": "Teknologia",
+      "title": "Koulu | Helsingin yliopiston kaikkien aikojen suosituin kurssi saa jatkoa – järjestäjien tavoitteena opettaa tekoälyn perusteet prosentille maailman väestöstä",
+      "lead": "Building AI on maksuton ja kaikille avoin verkkokurssi.",
+      "link": "https://www.hs.fi/teknologia/art-2000006676205.html",
+      "published": "2020-10-21T05:00:00Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Helsingin Sanomat",
+      "feed": "Teknologia",
+      "title": "Tutkijat opettivat tekoälyn matkimaan kitaran säröääniä lähes täydellisesti, mutta HS:n musiikkitoimittaja kuuli silti eron – Testaa, tunnistatko aidon äänen",
+      "lead": "Isot ja painavat kitaravahvistimet voivat jäädä pian tarpeettomiksi.",
+      "link": "https://www.hs.fi/teknologia/art-2000006407303.html",
+      "published": "2020-02-14T10:16:28Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Iltalehti",
+      "feed": "Uutiset",
+      "title": "Tekoälyporno leviää hurjaa vauhtia – Asian­tuntijalta suora viesti miehille",
+      "lead": "",
+      "link": "https://www.iltalehti.fi/kotimaa/a/290fe885-f4d7-4433-931c-f8dd501a5ab7?utm_source=rss",
+      "published": "2026-12-02T19:09:22Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Iltalehti"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Iltalehti",
+      "feed": "Digiuutiset",
+      "title": "Anthropic: Läpimurto",
+      "lead": "",
+      "link": "https://www.iltalehti.fi/digiuutiset/a/f6bac6de-5257-4675-b860-d0093b16547c?utm_source=rss",
+      "published": "2026-12-01T19:30:38Z",
+      "keyword": "anthropic",
+      "outlets": [
+        "Iltalehti"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Ilta-Sanomat",
+      "feed": "Tuoreimmat",
+      "title": "Väite: J.D. Vance soitti Nvidian hallitukselle Jensen Huangista",
+      "lead": "Demokraattiedustaja väittää Vancella olleen suuri rooli Huangin paluussa.",
+      "link": "https://www.is.fi/taloussanomat/art-2000012453303.html",
+      "published": "2026-12-02T20:20:00Z",
+      "keyword": "nvidia",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Ilta-Sanomat",
+      "feed": "Tuoreimmat",
+      "title": "Tekoälysisältöihin tulee muutos, jota ihmis­silmä ei huomaa",
+      "lead": "Deadline oli keskiviikko.",
+      "link": "https://www.is.fi/digitoday/art-2000012449839.html",
+      "published": "2026-12-02T17:30:00Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": [
+        {
+          "outlet": "Ilta-Sanomat",
+          "title": "Tekoälysisältöihin tulee muutos, jota ihmis­silmä ei huomaa",
+          "link": "https://www.is.fi/digitoday/art-2000012449839.html"
+        }
+      ]
+    },
+    {
+      "outlet": "Ilta-Sanomat",
+      "feed": "Tuoreimmat",
+      "title": "Kongressiedustaja: Trumpin hallinto pyysi Nvidialta miljoonien lahjoitusta – pian sallittiin sirukaupat Kiinaan",
+      "lead": "Nvidian toimitusjohtaja myönsi kuulemisessa sirujen päätyneen Kiinaan, vaikka oli aiemmin kiistänyt sen.",
+      "link": "https://www.is.fi/taloussanomat/art-2000012452345.html",
+      "published": "2026-12-02T14:45:00Z",
+      "keyword": "nvidia",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Ilta-Sanomat",
+      "feed": "Tuoreimmat",
+      "title": "Vuoden 2027 väri on valittu",
+      "lead": "Pantonen vuoden värin kerrotaan liittyvän esimerkiksi tekoälyn nopeaan kehitykseen.",
+      "link": "https://www.is.fi/menaiset/tyyli/art-2000012451331.html",
+      "published": "2026-12-02T14:00:00Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Ilta-Sanomat",
+      "feed": "Digitoday",
+      "title": "Anthropic kertoo löytäneensä teoreettisen aukon internetiä suojelevassa salauksessa",
+      "lead": "Löydöksiä ei voida käyttää sellaisenaan verkkohyökkäyksiin.",
+      "link": "https://www.is.fi/digitoday/art-2000012448303.html",
+      "published": "2026-12-01T03:56:00Z",
+      "keyword": "anthropic",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Ilta-Sanomat",
+      "feed": "Digitoday",
+      "title": "Kaarina, 25, katseli itseään pornovideolta – outo asia kasvoissa paljasti karmivan totuuden",
+      "lead": "Miehet jakavat someryhmissä pornoa naisista, joita he ovat kuvanneet salaa tai ”riisuneet” tekoälyn avulla. 25-vuotias Kaarina on yksi iljettävän ilmiön uhreista, ja nyt hän haluaa varoittaa muita.",
+      "link": "https://www.is.fi/digitoday/art-2000012372011.html",
+      "published": "2026-11-30T18:15:00Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Ilta-Sanomat",
+      "feed": "Digitoday",
+      "title": "Tekoälybotit alkoivat tehdä massiivisia määriä pöytävarauksia – ravintoloitsijat helisemässä",
+      "lead": "Tekoälybotit aiheuttavat ongelmia ravintoloille Britanniassa ja Yhdysvalloissa.",
+      "link": "https://www.is.fi/digitoday/art-2000012444738.html",
+      "published": "2026-11-29T02:24:00Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Ilta-Sanomat",
+      "feed": "Digitoday",
+      "title": "OpenAI haastoi Applen oikeuteen, syyttää liike­salaisuuksien varastamisesta",
+      "lead": "Kyseessä on vastakanne Applen kesällä tekemään kanteeseen.",
+      "link": "https://www.is.fi/digitoday/art-2000012443708.html",
+      "published": "2026-11-28T00:48:00Z",
+      "keyword": "openai",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Ilta-Sanomat",
+      "feed": "Digitoday",
+      "title": "Tekoäly­jättien työntekijöiltä hätä­huuto",
+      "lead": "Uusimmat mallit kammottavat monia niiden parissa työskenteleviä, Axios kertoo.",
+      "link": "https://www.is.fi/digitoday/art-2000012436622.html",
+      "published": "2026-11-26T16:28:00Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Ilta-Sanomat",
+      "feed": "Digitoday",
+      "title": "Nyt tuli jäätävä ennuste siitä, mihin tekoäly pystyy jo ensi vuonna",
+      "lead": "Ensi vuonna voi rytistä.",
+      "link": "https://www.is.fi/digitoday/tietoturva/art-2000012431064.html",
+      "published": "2026-11-23T18:45:00Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    }
+  ]
+}

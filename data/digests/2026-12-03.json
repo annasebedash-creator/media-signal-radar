@@ -1,0 +1,367 @@
+{
+  "date": "2026-12-03",
+  "topic": "Tekoäly Suomessa",
+  "summary": [
+    "Nvidian toimitusjohtaja Jensen Huang on joutunut kriittiseen tarkasteluun kongressin kuulemisissa tekoälysirujen vientirajoitusten ja turvallisuusriskeihin liittyvien huolien vuoksi.",
+    "Helsingin yliopiston suosittu tekoälykurssi jatkuu, tavoitteena opettaa tekoälyn perusteet prosentille maailman väestöstä, mikä voi vaikuttaa työmarkkinoihin.",
+    "Patria kehittää uusia drooneja salaisessa paikassa yhteistyössä kansainvälisten kumppanien kanssa, mikä korostaa suomalaisen tekoälyosaamisen merkitystä."
+  ],
+  "top_signals": [
+    {
+      "title": "Nvidian toimitusjohtajan Jensen Huangin kuulemiset jatkuvat",
+      "lead": "Kohua on herättänyt Huangin suhde Kiinan vakoojaksi epäiltyyn naiseen ja epäily siitä, että yhtiön tekoälysiruja olisi päätynyt Kiinaan vastoin vientirajoituksia.",
+      "link": "https://yle.fi/a/74-20260298?origin=rss",
+      "outlet": "Yle",
+      "outlets": [
+        "Yle"
+      ],
+      "outlet_count": 1,
+      "relevance": 3,
+      "finland_link": false,
+      "signal_type": "crisis",
+      "tone": "critical",
+      "stakeholders": [
+        "Nvidia",
+        "Jensen Huang"
+      ],
+      "why_care": "Herättää huolta tekoälysirujen vientirajoitusten noudattamisesta ja mahdollisista turvallisuusriskeistä."
+    },
+    {
+      "title": "Tällaisia drooneja Patria kehittää nyt – tehdasta rakennetaan salaisessa paikassa",
+      "lead": "Patria esitteli uusia droonijärjestelmiä Suomessa yhdessä ukrainalaisen General Cherryn ja suomalaisen tekoäly-yhtiö NestAI:n kanssa.",
+      "link": "https://yle.fi/a/74-20260255?origin=rss",
+      "outlet": "Yle",
+      "outlets": [
+        "Yle"
+      ],
+      "outlet_count": 1,
+      "relevance": 2,
+      "finland_link": true,
+      "signal_type": "launch",
+      "tone": "neutral",
+      "stakeholders": [
+        "Patria",
+        "General Cherry",
+        "NestAI"
+      ],
+      "why_care": "Uutinen tuo esiin suomalaisen tekoäly-yhtiön roolin uusien teknologioiden kehittämisessä ja yhteistyön kansainvälisten kumppanien kanssa."
+    },
+    {
+      "title": "Datakeskukset | Data­keskuksista pitää tehdä Suomen valttikortti",
+      "lead": "Selkeällä kansallisella ohjelmalla voidaan varmistaa, etteivät datakeskusten rakentajat hyödy kohtuuttomasti Suomen edullisesta toimintaympäristöstä.",
+      "link": "https://www.hs.fi/nakemys/art-2000012450096.html",
+      "outlet": "Helsingin Sanomat",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 2,
+      "finland_link": true,
+      "signal_type": "opinion",
+      "tone": "neutral",
+      "stakeholders": [],
+      "why_care": "Korostaa datakeskusten roolia Suomen taloudellisessa strategiassa ja niiden sääntelyn tarpeellisuutta."
+    },
+    {
+      "title": "Koulu | Helsingin yliopiston kaikkien aikojen suosituin kurssi saa jatkoa – järjestäjien tavoitteena opettaa tekoälyn perusteet prosentille maailman väestöstä",
+      "lead": "Building AI on maksuton ja kaikille avoin verkkokurssi.",
+      "link": "https://www.hs.fi/teknologia/art-2000006676205.html",
+      "outlet": "Helsingin Sanomat",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 2,
+      "finland_link": true,
+      "signal_type": "launch",
+      "tone": "positive",
+      "stakeholders": [
+        "Helsingin yliopisto"
+      ],
+      "why_care": "Kurssi edistää tekoälyn osaamista laajasti ja voi vaikuttaa tulevaisuuden työmarkkinoihin."
+    },
+    {
+      "title": "Tekoäly­jättien työntekijöiltä hätä­huuto",
+      "lead": "Uusimmat mallit kammottavat monia niiden parissa työskenteleviä, Axios kertoo.",
+      "link": "https://www.is.fi/digitoday/art-2000012436622.html",
+      "outlet": "Ilta-Sanomat",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 2,
+      "finland_link": false,
+      "signal_type": "opinion",
+      "tone": "critical",
+      "stakeholders": [],
+      "why_care": "Tuo esiin työntekijöiden huolen tekoälyn kehityksen eettisistä ja turvallisuuskysymyksistä."
+    }
+  ],
+  "other_signals": [
+    {
+      "title": "Tekoäly | Tekoäly ei saa korvata inhimillisyyttä",
+      "lead": "Esimerkiksi toimeentulotukea koskevat päätökset vaativat yksilöllistä harkintaa ja elämäntilanteen ymmärtämistä.",
+      "link": "https://www.hs.fi/mielipide/art-2000012426636.html",
+      "outlet": "Helsingin Sanomat",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": true,
+      "signal_type": "opinion",
+      "tone": "critical",
+      "stakeholders": [],
+      "why_care": "Korostaa tekoälyn rajoitteita inhimillisten päätösten tekemisessä, mikä voi vaikuttaa julkiseen keskusteluun tekoälyn käytöstä sosiaalipalveluissa."
+    },
+    {
+      "title": "Tekoäly | Nuoret tyrmäävät tekoälyllä tehdyt mainokset Helsingissä ”naurettavina”",
+      "lead": "Moni nuori aikuinen tyrmää tekoälyn käytön ruokalistoissa, mainoksissa ja musiikissa. He ovat huolissaan työpaikkojen ja taiteen puolesta.",
+      "link": "https://www.hs.fi/helsinki/art-2000012444176.html",
+      "outlet": "Helsingin Sanomat",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": true,
+      "signal_type": "opinion",
+      "tone": "critical",
+      "stakeholders": [
+        "nuoret",
+        "Helsingin Sanomat"
+      ],
+      "why_care": "Tuo esiin nuorten huolen tekoälyn vaikutuksista työpaikkoihin ja taiteeseen."
+    },
+    {
+      "title": "Tutkijat opettivat tekoälyn matkimaan kitaran säröääniä lähes täydellisesti, mutta HS:n musiikkitoimittaja kuuli silti eron – Testaa, tunnistatko aidon äänen",
+      "lead": "Isot ja painavat kitaravahvistimet voivat jäädä pian tarpeettomiksi.",
+      "link": "https://www.hs.fi/teknologia/art-2000006407303.html",
+      "outlet": "Helsingin Sanomat",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": true,
+      "signal_type": "research",
+      "tone": "neutral",
+      "stakeholders": [],
+      "why_care": "Tutkimus tuo esiin tekoälyn kyvyt musiikkiteollisuudessa ja sen mahdolliset vaikutukset perinteisiin instrumentteihin."
+    },
+    {
+      "title": "Kaarina, 25, katseli itseään pornovideolta – outo asia kasvoissa paljasti karmivan totuuden",
+      "lead": "Miehet jakavat someryhmissä pornoa naisista, joita he ovat kuvanneet salaa tai ”riisuneet” tekoälyn avulla. 25-vuotias Kaarina on yksi iljettävän ilmiön uhreista, ja nyt hän haluaa varoittaa muita.",
+      "link": "https://www.is.fi/digitoday/art-2000012372011.html",
+      "outlet": "Ilta-Sanomat",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": true,
+      "signal_type": "crisis",
+      "tone": "critical",
+      "stakeholders": [
+        "Kaarina"
+      ],
+      "why_care": "Tuo esiin tekoälyn väärinkäytön riskit yksityisyydelle ja turvallisuudelle."
+    },
+    {
+      "title": "Valiokunnan puheenjohtaja: Nvidian johtoryhmän jäsenen lausunnoissa ristiriitaa Huangin kertoman kanssa",
+      "lead": "Edustajainhuoneen ulkoasiainvaliokunnan puheenjohtajan mukaan Nvidian varatoimitusjohtaja Teter oli kuulemisessaan paljon avoimempi kuin toimitusjohtaja Huang.",
+      "link": "https://yle.fi/a/74-20260299?origin=rss",
+      "outlet": "Yle",
+      "outlets": [
+        "Yle"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": false,
+      "signal_type": "opinion",
+      "tone": "neutral",
+      "stakeholders": [
+        "Nvidia",
+        "Huang",
+        "Teter"
+      ],
+      "why_care": "Valiokunnan puheenjohtajan kommentit voivat vaikuttaa Nvidian maineeseen ja sen suhteisiin poliittisiin päättäjiin."
+    },
+    {
+      "title": "Tekoäly | Olen kyllästynyt tekoälyllä tehtyihin mainoksiin",
+      "lead": "Voisiko yrityksillä olla jokin Joutsenmerkin tai Avainlipun kaltainen tunnus, jolla kuluttajalle kerrotaan mainonnan nojaavan täysin ihmisen ajatustyöhön?",
+      "link": "https://www.hs.fi/mielipide/art-2000012442877.html",
+      "outlet": "Helsingin Sanomat",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": false,
+      "signal_type": "opinion",
+      "tone": "critical",
+      "stakeholders": [],
+      "why_care": "Herättää keskustelua tekoälyn käytöstä mainonnassa ja sen vaikutuksista kuluttajiin."
+    },
+    {
+      "title": "Nvidia-kohu | ”En muista” ja ”en tiedä”, vastaili Jensen Huang kongressin 12-tuntisessa grillauksessa",
+      "lead": "Sirujätti Nvidian toimitusjohtaja Jensen Huang kiistää luovuttaneensa arkaluonteisia tietoja Alice Huangille, jonka epäillään vakoilleen Nvidiaa Kiinan hyväksi.",
+      "link": "https://www.hs.fi/visio/art-2000012450715.html",
+      "outlet": "Helsingin Sanomat",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": false,
+      "signal_type": "crisis",
+      "tone": "critical",
+      "stakeholders": [
+        "Nvidia",
+        "Jensen Huang",
+        "Alice Huang"
+      ],
+      "why_care": "Tuo esiin tekoälyn ja teknologian alalla tapahtuvia vakoiluskandaaleja, jotka voivat vaikuttaa yritysten maineeseen ja luottamukseen."
+    },
+    {
+      "title": "Tekoälyporno leviää hurjaa vauhtia – Asian­tuntijalta suora viesti miehille",
+      "lead": "",
+      "link": "https://www.iltalehti.fi/kotimaa/a/290fe885-f4d7-4433-931c-f8dd501a5ab7?utm_source=rss",
+      "outlet": "Iltalehti",
+      "outlets": [
+        "Iltalehti"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": false,
+      "signal_type": "opinion",
+      "tone": "neutral",
+      "stakeholders": [],
+      "why_care": "Keskustelu tekoälypornosta nostaa esiin tekoälyn eettiset ja sosiaaliset kysymykset."
+    },
+    {
+      "title": "Anthropic: Läpimurto",
+      "lead": "",
+      "link": "https://www.iltalehti.fi/digiuutiset/a/f6bac6de-5257-4675-b860-d0093b16547c?utm_source=rss",
+      "outlet": "Iltalehti",
+      "outlets": [
+        "Iltalehti"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": false,
+      "signal_type": "launch",
+      "tone": "neutral",
+      "stakeholders": [
+        "Anthropic"
+      ],
+      "why_care": "Uutinen nostaa esiin tekoälyalan kehitystä ja uusia innovaatioita."
+    },
+    {
+      "title": "Väite: J.D. Vance soitti Nvidian hallitukselle Jensen Huangista",
+      "lead": "Demokraattiedustaja väittää Vancella olleen suuri rooli Huangin paluussa.",
+      "link": "https://www.is.fi/taloussanomat/art-2000012453303.html",
+      "outlet": "Ilta-Sanomat",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": false,
+      "signal_type": "opinion",
+      "tone": "neutral",
+      "stakeholders": [],
+      "why_care": "Keskustelu Nvidian johtohenkilöiden roolista voi vaikuttaa tekoälyteollisuuden kehitykseen ja investointeihin."
+    },
+    {
+      "title": "Tekoälysisältöihin tulee muutos, jota ihmis­silmä ei huomaa",
+      "lead": "Deadline oli keskiviikko.",
+      "link": "https://www.is.fi/digitoday/art-2000012449839.html",
+      "outlet": "Ilta-Sanomat",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": false,
+      "signal_type": "trend",
+      "tone": "neutral",
+      "stakeholders": [],
+      "why_care": "Viittaa tekoälyn kehitykseen ja sen vaikutuksiin sisällöntuotannossa."
+    },
+    {
+      "title": "Kongressiedustaja: Trumpin hallinto pyysi Nvidialta miljoonien lahjoitusta – pian sallittiin sirukaupat Kiinaan",
+      "lead": "Nvidian toimitusjohtaja myönsi kuulemisessa sirujen päätyneen Kiinaan, vaikka oli aiemmin kiistänyt sen.",
+      "link": "https://www.is.fi/taloussanomat/art-2000012452345.html",
+      "outlet": "Ilta-Sanomat",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": false,
+      "signal_type": "crisis",
+      "tone": "critical",
+      "stakeholders": [
+        "Kongressiedustaja",
+        "Nvidia"
+      ],
+      "why_care": "Herättää huolta tekoälysirujen vientirajoituksista ja niiden vaikutuksista kansalliseen turvallisuuteen."
+    },
+    {
+      "title": "Vuoden 2027 väri on valittu",
+      "lead": "Pantonen vuoden värin kerrotaan liittyvän esimerkiksi tekoälyn nopeaan kehitykseen.",
+      "link": "https://www.is.fi/menaiset/tyyli/art-2000012451331.html",
+      "outlet": "Ilta-Sanomat",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": false,
+      "signal_type": "trend",
+      "tone": "neutral",
+      "stakeholders": [],
+      "why_care": "Viittaa tekoälyn kehityksen vaikutukseen kulttuurisiin ilmiöihin."
+    },
+    {
+      "title": "Tekoälybotit alkoivat tehdä massiivisia määriä pöytävarauksia – ravintoloitsijat helisemässä",
+      "lead": "Tekoälybotit aiheuttavat ongelmia ravintoloille Britanniassa ja Yhdysvalloissa.",
+      "link": "https://www.is.fi/digitoday/art-2000012444738.html",
+      "outlet": "Ilta-Sanomat",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": false,
+      "signal_type": "crisis",
+      "tone": "critical",
+      "stakeholders": [],
+      "why_care": "Tuo esiin tekoälyn aiheuttamat haasteet ja riskit ravintola-alalla."
+    },
+    {
+      "title": "Nyt tuli jäätävä ennuste siitä, mihin tekoäly pystyy jo ensi vuonna",
+      "lead": "Ensi vuonna voi rytistä.",
+      "link": "https://www.is.fi/digitoday/tietoturva/art-2000012431064.html",
+      "outlet": "Ilta-Sanomat",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": false,
+      "signal_type": "trend",
+      "tone": "neutral",
+      "stakeholders": [],
+      "why_care": "Tuo esiin tekoälyn kehityksen mahdollisuuksia ja haasteita tulevaisuudessa."
+    }
+  ],
+  "stats": {
+    "feeds": 11,
+    "items_fetched": 510,
+    "signals": 20,
+    "classifier_model": "gpt-4o-mini",
+    "summary_model": "gpt-4o"
+  }
+}
