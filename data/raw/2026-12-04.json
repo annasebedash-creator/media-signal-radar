@@ -1,0 +1,366 @@
+{
+  "date": "2026-12-04",
+  "fetched_at": "2026-12-04T06:05:24+02:00",
+  "topic": "Tekoäly Suomessa",
+  "feeds": {
+    "Yle / Pääuutiset": {
+      "ok": true,
+      "items": 13
+    },
+    "Yle / Tuoreimmat": {
+      "ok": true,
+      "items": 20
+    },
+    "Helsingin Sanomat / Tuoreimmat": {
+      "ok": true,
+      "items": 99
+    },
+    "Helsingin Sanomat / Teknologia": {
+      "ok": true,
+      "items": 100
+    },
+    "Kauppalehti / Pääuutiset": {
+      "ok": true,
+      "items": 10
+    },
+    "Tekniikka&Talous / Uutiset": {
+      "ok": true,
+      "items": 10
+    },
+    "MTV Uutiset / Uusimmat": {
+      "ok": true,
+      "items": 20
+    },
+    "Iltalehti / Uutiset": {
+      "ok": true,
+      "items": 20
+    },
+    "Iltalehti / Digiuutiset": {
+      "ok": true,
+      "items": 20
+    },
+    "Ilta-Sanomat / Tuoreimmat": {
+      "ok": true,
+      "items": 100
+    },
+    "Ilta-Sanomat / Digitoday": {
+      "ok": true,
+      "items": 100
+    }
+  },
+  "totals": {
+    "items_fetched": 512,
+    "items_matched": 22,
+    "signals": 22
+  },
+  "signals": [
+    {
+      "outlet": "Helsingin Sanomat",
+      "feed": "Tuoreimmat",
+      "title": "Työelämä | Ihmisten johtaminen on johtamisen kovaa ydintä",
+      "lead": "Tekoäly voi auttaa johtajaa, mutta se ei korvaa kykyä kuunnella, havaita tunnelmaa ja puuttua epäkohtiin.",
+      "link": "https://www.hs.fi/mielipide/art-2000012434012.html",
+      "published": "2026-12-04T00:00:00Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Helsingin Sanomat",
+      "feed": "Tuoreimmat",
+      "title": "Nvidia-kohu | Jensen Huang sala­suhteestaan: ”Emme olleet rakastuneita”",
+      "lead": "Yhtiönsä johtoon palautettu Huang sanoi pitävänsä epätodennäköisenä, että Kiinan asevoimat tukeutuisi amerikkalaisiin tuotteisiin.",
+      "link": "https://www.hs.fi/maailma/art-2000012455890.html",
+      "published": "2026-12-03T20:05:00Z",
+      "keyword": "nvidia",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Helsingin Sanomat",
+      "feed": "Tuoreimmat",
+      "title": "Tekoäly | Hyvä hoito on tärkeämpää kuin syyllisten löytäminen",
+      "lead": "Lainsäädännön tulisi keskittyä enemmän onnistumisen mahdollistamiseen kuin epäonnistumisen syyllisten etsimiseen.",
+      "link": "https://www.hs.fi/mielipide/art-2000012449218.html",
+      "published": "2026-12-03T14:45:00Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Helsingin Sanomat",
+      "feed": "Tuoreimmat",
+      "title": "Mielenterveys | Ilkka Paananen näki, kuinka tuhannet nuoret purkivat pahaa oloaan tekoälylle",
+      "lead": "Ilkka Paananen sai ajatuksen turvallisesta tekoälybotista nuorille. Hän ja neljä teknologiayrittäjää rahoittavat uutta säätiötä kymmenellä miljoonalla eurolla.",
+      "link": "https://www.hs.fi/suomi/art-2000012447996.html",
+      "published": "2026-12-03T13:12:00Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Helsingin Sanomat",
+      "feed": "Tuoreimmat",
+      "title": "Murrosaika | Pieni klikki tekee vallan­kaappausta, ja me tuijotamme toisaalle",
+      "lead": "Pohdimme, kuuluuko ruokakuljetusrobottia auttaa pois lumihangesta, kun olisi kiire pohtia, mitä ihmisyydestämme jää tekoälyvallankumouksessa jäljelle.",
+      "link": "https://www.hs.fi/feature/art-2000012449173.html",
+      "published": "2026-12-03T09:00:00Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Helsingin Sanomat",
+      "feed": "Teknologia",
+      "title": "Koulu | Helsingin yliopiston kaikkien aikojen suosituin kurssi saa jatkoa – järjestäjien tavoitteena opettaa tekoälyn perusteet prosentille maailman väestöstä",
+      "lead": "Building AI on maksuton ja kaikille avoin verkkokurssi.",
+      "link": "https://www.hs.fi/teknologia/art-2000006676205.html",
+      "published": "2020-10-21T05:00:00Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Helsingin Sanomat",
+      "feed": "Teknologia",
+      "title": "Tutkijat opettivat tekoälyn matkimaan kitaran säröääniä lähes täydellisesti, mutta HS:n musiikkitoimittaja kuuli silti eron – Testaa, tunnistatko aidon äänen",
+      "lead": "Isot ja painavat kitaravahvistimet voivat jäädä pian tarpeettomiksi.",
+      "link": "https://www.hs.fi/teknologia/art-2000006407303.html",
+      "published": "2020-02-14T10:16:28Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Kauppalehti",
+      "feed": "Pääuutiset",
+      "title": "Trump New York Timesille: Voin muuttaa mieltäni Huangin suhteen",
+      "lead": "Pesidentti Donald Trump sanoo, että meneillään oleva tutkinta saattaa paljastaa asioita, joiden vuoksi hän ei enää tue Nvidian toimitusjohtajaa Jensen Huangia.",
+      "link": "https://www.kauppalehti.fi/uutiset/a/b21dc6e9-2891-4ed4-924a-43a09c609674?utm_source=rss",
+      "published": "2026-12-03T22:12:00Z",
+      "keyword": "nvidia",
+      "outlets": [
+        "Kauppalehti"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Kauppalehti",
+      "feed": "Pääuutiset",
+      "title": "Tietoturvayhtiöt nostivat Nasdaqia − Dow Jonesin nousuputki päättyi",
+      "lead": "Nvidia ja bitcoin laskivat, mutta tietoturvayhtiöt tulivat Nasdaqin tueksi.",
+      "link": "https://www.kauppalehti.fi/uutiset/a/187baf1f-bd39-4a91-9c15-ce7ac1bb7e05?utm_source=rss",
+      "published": "2026-12-03T21:31:00Z",
+      "keyword": "nvidia",
+      "outlets": [
+        "Kauppalehti"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Kauppalehti",
+      "feed": "Pääuutiset",
+      "title": "Nvidian Huang senaatissa: Piirejä salakuljetetaan Kiinaan",
+      "lead": "Nvidian toimitusjohtaja Jensen Huang myönsi senaatin kuulemisessa, että Kiinaan salakuljetetaan tietokoneita, joissa on Nvidian piirejä. Hän kiisti kuitenkin, että piirejä olisi ohjattu Kiinaan singaporelaisen Megaspeedin kautta.",
+      "link": "https://www.kauppalehti.fi/uutiset/a/5eb92cf5-a33f-40e9-966c-e10bd3eb6769?utm_source=rss",
+      "published": "2026-12-03T18:42:00Z",
+      "keyword": "nvidia",
+      "outlets": [
+        "Kauppalehti"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Kauppalehti",
+      "feed": "Pääuutiset",
+      "title": "Nokian kumppani pakittaa",
+      "lead": "Brittiläinen datakeskusrakentaja lykkää listautumistaan. Samalla paineet rahoituksesta lisääntyvät.",
+      "link": "https://www.kauppalehti.fi/uutiset/a/6ab770a0-408a-49d3-adca-793887c62818?utm_source=rss",
+      "published": "2026-12-03T16:27:00Z",
+      "keyword": "datakeskus",
+      "outlets": [
+        "Kauppalehti"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Tekniikka&Talous",
+      "feed": "Uutiset",
+      "title": "Huijaukset rehottavat somessa – EU uhkaa Metaa jopa yli 10 miljardin euron sakolla",
+      "lead": "EU-komissio epäilee Metan rikkoneen digipalvelusäädöstä, koska yhtiö ei ole torjunut riittävästi Facebookissa ja Instagramissa leviävää huijausmainontaa. Euroopassa maksuhuijaukset aiheuttavat jo miljarditappioita, ja tekoäly tekee niistä entistä vaikeammin tunnistettavia.",
+      "link": "https://www.tekniikkatalous.fi/uutiset/a/623c7ff7-e092-4dec-9f8c-d133f97cc31c?utm_source=rss",
+      "published": "2026-12-03T14:55:28Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Tekniikka&Talous"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Iltalehti",
+      "feed": "Digiuutiset",
+      "title": "Anthropic: Läpimurto",
+      "lead": "",
+      "link": "https://www.iltalehti.fi/digiuutiset/a/f6bac6de-5257-4675-b860-d0093b16547c?utm_source=rss",
+      "published": "2026-12-01T19:30:38Z",
+      "keyword": "anthropic",
+      "outlets": [
+        "Iltalehti"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Ilta-Sanomat",
+      "feed": "Tuoreimmat",
+      "title": "Jensen Huang myönsi julkisesti harrastaneensa seksiä Alice Huangin kanssa – kiisti tietojen vuotamisen",
+      "lead": "Nvidian toimitusjohtaja vastasi kysymyksiin senaatin piinapenkissä.",
+      "link": "https://www.is.fi/ulkomaat/art-2000012455808.html",
+      "published": "2026-12-03T19:36:00Z",
+      "keyword": "nvidia",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Ilta-Sanomat",
+      "feed": "Digitoday",
+      "title": "Espoolaisessa kaupassa on käytössä uusi keino napata myymälävaras jo ennen kassalle tuloa",
+      "lead": "Ruokakaupassa asioivan ihmisen tietynlainen käytös voi nykyään herättää henkilökunnan huomion jo kauan ennen kassalle saapumista. Tässä auttaa tekoäly.",
+      "link": "https://www.is.fi/digitoday/art-2000012449707.html",
+      "published": "2026-12-03T05:29:00Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Ilta-Sanomat",
+      "feed": "Digitoday",
+      "title": "Tekoälysisältöihin tulee muutos, jota ihmis­silmä ei huomaa",
+      "lead": "Deadline oli keskiviikko.",
+      "link": "https://www.is.fi/digitoday/art-2000012449839.html",
+      "published": "2026-12-02T17:30:00Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Ilta-Sanomat",
+      "feed": "Digitoday",
+      "title": "Anthropic kertoo löytäneensä teoreettisen aukon internetiä suojelevassa salauksessa",
+      "lead": "Löydöksiä ei voida käyttää sellaisenaan verkkohyökkäyksiin.",
+      "link": "https://www.is.fi/digitoday/art-2000012448303.html",
+      "published": "2026-12-01T03:56:00Z",
+      "keyword": "anthropic",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Ilta-Sanomat",
+      "feed": "Digitoday",
+      "title": "Kaarina, 25, katseli itseään pornovideolta – outo asia kasvoissa paljasti karmivan totuuden",
+      "lead": "Miehet jakavat someryhmissä pornoa naisista, joita he ovat kuvanneet salaa tai ”riisuneet” tekoälyn avulla. 25-vuotias Kaarina on yksi iljettävän ilmiön uhreista, ja nyt hän haluaa varoittaa muita.",
+      "link": "https://www.is.fi/digitoday/art-2000012372011.html",
+      "published": "2026-11-30T18:15:00Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Ilta-Sanomat",
+      "feed": "Digitoday",
+      "title": "Tekoälybotit alkoivat tehdä massiivisia määriä pöytävarauksia – ravintoloitsijat helisemässä",
+      "lead": "Tekoälybotit aiheuttavat ongelmia ravintoloille Britanniassa ja Yhdysvalloissa.",
+      "link": "https://www.is.fi/digitoday/art-2000012444738.html",
+      "published": "2026-11-29T02:24:00Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Ilta-Sanomat",
+      "feed": "Digitoday",
+      "title": "OpenAI haastoi Applen oikeuteen, syyttää liike­salaisuuksien varastamisesta",
+      "lead": "Kyseessä on vastakanne Applen kesällä tekemään kanteeseen.",
+      "link": "https://www.is.fi/digitoday/art-2000012443708.html",
+      "published": "2026-11-28T00:48:00Z",
+      "keyword": "openai",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Ilta-Sanomat",
+      "feed": "Digitoday",
+      "title": "Tekoäly­jättien työntekijöiltä hätä­huuto",
+      "lead": "Uusimmat mallit kammottavat monia niiden parissa työskenteleviä, Axios kertoo.",
+      "link": "https://www.is.fi/digitoday/art-2000012436622.html",
+      "published": "2026-11-26T16:28:00Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Ilta-Sanomat",
+      "feed": "Digitoday",
+      "title": "Nyt tuli jäätävä ennuste siitä, mihin tekoäly pystyy jo ensi vuonna",
+      "lead": "Ensi vuonna voi rytistä.",
+      "link": "https://www.is.fi/digitoday/tietoturva/art-2000012431064.html",
+      "published": "2026-11-23T18:45:00Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    }
+  ]
+}
