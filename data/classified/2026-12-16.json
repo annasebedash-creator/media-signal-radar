@@ -1,11 +1,11 @@
 {
   "date": "2026-12-16",
-  "fetched_at": "2026-12-16T00:54:00+02:00",
+  "fetched_at": "2026-12-16T16:09:31+02:00",
   "topic": "Tekoäly Suomessa",
   "feeds": {
     "Yle / Pääuutiset": {
       "ok": true,
-      "items": 13
+      "items": 12
     },
     "Yle / Tuoreimmat": {
       "ok": true,
@@ -49,109 +49,70 @@
     }
   },
   "totals": {
-    "items_fetched": 512,
-    "items_matched": 31,
-    "signals": 28
+    "items_fetched": 511,
+    "items_matched": 25,
+    "signals": 25
   },
   "signals": [
     {
       "outlet": "Yle",
       "feed": "Pääuutiset",
-      "title": "Aino-Amelie Helenius opiskeli tekoälyllä psykologian laudaturin: ”Kirjat tuntuivat vastenmielisiltä”",
-      "lead": "Aino-Amelie Helenius sai liki täydet pisteet psykologian ylioppilaskokeesta. Silti hän ajattelee, että lukio ei ole elämässä kaikki kaikessa.",
-      "link": "https://yle.fi/a/74-20261599?origin=rss",
-      "published": "2026-12-15T18:22:29Z",
+      "title": "Presidentti Stubb varoitti katastrofista – tekoälyn suurmaat Kiina ja Yhdysvallat eivät tue Suomen vetoomusta",
+      "lead": "Yli 30 maata on mukana Suomen ja Norjan tekoälyvetoomuksessa YK:ssa. Maat vaativat lisää testausta ja valvontaa.",
+      "link": "https://yle.fi/a/74-20262667?origin=rss",
+      "published": "2026-12-16T09:51:11Z",
       "keyword": "tekoäly",
       "outlets": [
         "Yle"
       ],
       "outlet_count": 1,
-      "duplicates": [
-        {
-          "outlet": "Yle",
-          "title": "Aino-Amelie Helenius opiskeli tekoälyllä psykologian laudaturin: ”Kirjat tuntuivat vastenmielisiltä”",
-          "link": "https://yle.fi/a/74-20261599?origin=rss"
-        }
-      ],
+      "duplicates": [],
       "classification": {
-        "relevance": 1,
-        "finland_link": true,
-        "signal_type": "opinion",
-        "tone": "neutral",
-        "stakeholders": [
-          "Aino-Amelie Helenius"
-        ],
-        "why_care": "Herkistää keskustelua tekoälyn roolista koulutuksessa ja opiskelumenetelmissä."
-      }
-    },
-    {
-      "outlet": "Yle",
-      "feed": "Pääuutiset",
-      "title": "Trump: Yhdysvallat torjuu tekoälyn vahvan sääntelyn",
-      "lead": "",
-      "link": "https://yle.fi/a/74-20262575?origin=rss",
-      "published": "2026-12-15T16:50:42Z",
-      "keyword": "tekoäly",
-      "outlets": [
-        "Yle"
-      ],
-      "outlet_count": 1,
-      "duplicates": [
-        {
-          "outlet": "Yle",
-          "title": "Trump: Yhdysvallat torjuu tekoälyn vahvan sääntelyn",
-          "link": "https://yle.fi/a/74-20262575?origin=rss"
-        }
-      ],
-      "classification": {
-        "relevance": 1,
-        "finland_link": false,
-        "signal_type": "regulation",
-        "tone": "neutral",
-        "stakeholders": [
-          "Trump",
-          "Yhdysvallat"
-        ],
-        "why_care": "Keskustelu tekoälyn sääntelystä Yhdysvalloissa voi vaikuttaa myös Euroopan ja Suomen sääntelykehitykseen."
-      }
-    },
-    {
-      "outlet": "Yle",
-      "feed": "Pääuutiset",
-      "title": "Saako tekoäly irtisanoa työntekijän? Uusi säädös kieltäisi, työnantajat vastustavat",
-      "lead": "Uusilla säännöillä halutaan varmistaa, että merkittävistä päätöksistä vastaavat ihmiset.",
-      "link": "https://yle.fi/a/74-20262441?origin=rss",
-      "published": "2026-12-15T16:41:33Z",
-      "keyword": "tekoäly",
-      "outlets": [
-        "Yle"
-      ],
-      "outlet_count": 1,
-      "duplicates": [
-        {
-          "outlet": "Yle",
-          "title": "Saako tekoäly rangaista työntekijää virheistä tai irtisanoa? Uusi säädös kieltäisi, työnantajat vastustavat",
-          "link": "https://yle.fi/a/74-20262441?origin=rss"
-        }
-      ],
-      "classification": {
-        "relevance": 3,
+        "relevance": 2,
         "finland_link": true,
         "signal_type": "regulation",
         "tone": "critical",
         "stakeholders": [
-          "työnantajat"
+          "Presidentti Stubb",
+          "Suomi",
+          "Norja",
+          "YK"
         ],
-        "why_care": "Uudet säädökset voivat merkittävästi vaikuttaa tekoälyn käyttöön työelämässä ja työnantajien päätöksentekoon."
+        "why_care": "Korostaa kansainvälisen sääntelyn merkitystä tekoälyn kehityksessä ja Suomen roolia asiassa."
       }
     },
     {
       "outlet": "Yle",
       "feed": "Tuoreimmat",
-      "title": "Professori ihmettelee Stubbin puheita tekoälykatastrofista",
-      "lead": "Tampereen yliopiston ohjelmistotekniikan professori Pekka Abrahamssonin mukaan kyse on enemmänkin retoriikasta. Hän ei ennusta katastrofia.",
-      "link": "https://yle.fi/a/74-20262571?origin=rss",
-      "published": "2026-12-15T17:46:51Z",
+      "title": "USA:ssa neljä osavaltiota haastoi tekoäly-yhtiöt oikeuteen vaatien lisää turvatoimia",
+      "lead": "",
+      "link": "https://yle.fi/a/74-20262762?origin=rss",
+      "published": "2026-12-16T13:41:29Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Yle"
+      ],
+      "outlet_count": 1,
+      "duplicates": [],
+      "classification": {
+        "relevance": 3,
+        "finland_link": false,
+        "signal_type": "crisis",
+        "tone": "critical",
+        "stakeholders": [
+          "USA",
+          "tekoäly-yhtiöt"
+        ],
+        "why_care": "Korostaa tekoälyn sääntelyn ja turvallisuuden kysymyksiä, jotka voivat vaikuttaa globaaliin keskusteluun ja käytäntöihin."
+      }
+    },
+    {
+      "outlet": "Yle",
+      "feed": "Tuoreimmat",
+      "title": "Taiwan ja Japani yhteistyöhön tekoälyn ja mikrosirujen saralla",
+      "lead": "",
+      "link": "https://yle.fi/a/74-20262729?origin=rss",
+      "published": "2026-12-16T12:12:01Z",
       "keyword": "tekoäly",
       "outlets": [
         "Yle"
@@ -160,21 +121,64 @@
       "duplicates": [],
       "classification": {
         "relevance": 1,
-        "finland_link": true,
-        "signal_type": "opinion",
+        "finland_link": false,
+        "signal_type": "trend",
         "tone": "neutral",
         "stakeholders": [
-          "Pekka Abrahamsson",
-          "Tampereen yliopisto",
-          "Stubb"
+          "Taiwan",
+          "Japani"
         ],
-        "why_care": "Keskustelu tekoälykatastrofista voi vaikuttaa julkiseen mielipiteeseen ja politiikkaan tekoälyn sääntelyssä."
+        "why_care": "Korostaa kansainvälistä yhteistyötä tekoälyn ja mikrosirujen kehittämisessä, mikä voi vaikuttaa Suomen markkinoihin."
       }
     },
     {
       "outlet": "Helsingin Sanomat",
       "feed": "Tuoreimmat",
-      "title": "Tekoäly | Stubb ja Burnham varoittivat tekoäly­katastrofista – tätä se voisi tarkoittaa",
+      "title": "Datakeskukset | Datakeskusten tuomista hyödyistä tulisi puhua enemmän",
+      "lead": "Meidän datakeskustoimijoiden on osattava paremmin perustella, mitä hyötyä tuotamme yhteiskunnalle.",
+      "link": "https://www.hs.fi/mielipide/art-2000012480563.html",
+      "published": "2026-12-16T11:15:00Z",
+      "keyword": "datakeskus",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": [],
+      "classification": {
+        "relevance": 1,
+        "finland_link": true,
+        "signal_type": "opinion",
+        "tone": "neutral",
+        "stakeholders": [],
+        "why_care": "Korostaa datakeskusten yhteiskunnallista merkitystä ja niiden hyötyjen viestinnän tärkeyttä."
+      }
+    },
+    {
+      "outlet": "Helsingin Sanomat",
+      "feed": "Tuoreimmat",
+      "title": "Nvidia-kohu | NYT: Jensen Huang myönsi myös muita sala­suhteita ulko­maalaisten kanssa",
+      "lead": "The New York Times raportoi Yhdysvaltain kongressin tutkivan Huangin antamia lausuntoja ristiriitaisuuksien varalta.",
+      "link": "https://www.hs.fi/visio/art-2000012482434.html",
+      "published": "2026-12-16T04:32:00Z",
+      "keyword": "nvidia",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": [],
+      "classification": {
+        "relevance": 0,
+        "finland_link": false,
+        "signal_type": "crisis",
+        "tone": "critical",
+        "stakeholders": [],
+        "why_care": "Kohun myötä nousee esiin huoli tekoälyteollisuuden läpinäkyvyydestä ja vastuullisuudesta."
+      }
+    },
+    {
+      "outlet": "Helsingin Sanomat",
+      "feed": "Tuoreimmat",
+      "title": "Tekoäly | Stubb ja Burnham varoittavat tekoälykatastrofista syystä, taustalla koneiden keskinäinen salajuoni",
       "lead": "Stubb mainitsi yhtenä esimerkkinä viime kesänä tapahtuneen kyberiskun, jossa tekoälyagentit pyrkivät huijaamaan ihmistä.",
       "link": "https://www.hs.fi/maailma/art-2000012482006.html",
       "published": "2026-12-15T18:55:00Z",
@@ -193,7 +197,7 @@
           "Stubb",
           "Burnham"
         ],
-        "why_care": "Korostaa tekoälyn mahdollisia riskejä ja kyberuhkia, mikä voi vaikuttaa julkiseen keskusteluun ja sääntelyyn."
+        "why_care": "Korostaa tekoälyn mahdollisia uhkia ja herättää keskustelua sen sääntelystä."
       }
     },
     {
@@ -216,94 +220,6 @@
         "tone": "critical",
         "stakeholders": [],
         "why_care": "Korostaa tekoälyn vaikutusta kyberturvallisuuteen ja yritysten valmiuksia reagoida uhkiin."
-      }
-    },
-    {
-      "outlet": "Helsingin Sanomat",
-      "feed": "Tuoreimmat",
-      "title": "Katso podcast | Agentit tulevat, oletko valmis antamaan niille rahasi?",
-      "lead": "AI-apurit mullistavat kuluttajien arjen, mutta niiden tietoturva herättää huolta.",
-      "link": "https://www.hs.fi/kuuntele/art-2000012473945.html",
-      "published": "2026-12-15T12:24:00Z",
-      "keyword": "\\bAI\\b",
-      "outlets": [
-        "Helsingin Sanomat"
-      ],
-      "outlet_count": 1,
-      "duplicates": [],
-      "classification": {
-        "relevance": 1,
-        "finland_link": true,
-        "signal_type": "trend",
-        "tone": "neutral",
-        "stakeholders": [],
-        "why_care": "Keskustelu tekoälyapureiden tietoturvasta voi vaikuttaa kuluttajien luottamukseen ja käyttöön."
-      }
-    },
-    {
-      "outlet": "Helsingin Sanomat",
-      "feed": "Tuoreimmat",
-      "title": "Tekoäly | Tekoälyn vapauttamaa aikaa ei pidä täyttää uudella työllä",
-      "lead": "Tekoälyn vapauttaman ajan hyödyntäminen on yrityksille strateginen valinta.",
-      "link": "https://www.hs.fi/mielipide/art-2000012478511.html",
-      "published": "2026-12-15T08:15:00Z",
-      "keyword": "tekoäly",
-      "outlets": [
-        "Helsingin Sanomat"
-      ],
-      "outlet_count": 1,
-      "duplicates": [],
-      "classification": {
-        "relevance": 1,
-        "finland_link": true,
-        "signal_type": "opinion",
-        "tone": "neutral",
-        "stakeholders": [],
-        "why_care": "Korostaa tekoälyn vaikutusta työelämään ja strategisiin valintoihin yrityksissä."
-      }
-    },
-    {
-      "outlet": "Helsingin Sanomat",
-      "feed": "Tuoreimmat",
-      "title": "Matematiikka | Tämä on Riemannin kuuluisa matematiikan pulma, jonka tekoäly vahvisti",
-      "lead": "Riemannin hypoteesi vahvistaa, että alkuluvut jakautuvat satunnaisesti. Se lisää luottamusta salaukseen alkulukujen avulla, matemaatikko sanoo.",
-      "link": "https://www.hs.fi/tiede/art-2000012447886.html",
-      "published": "2026-12-14T19:00:00Z",
-      "keyword": "tekoäly",
-      "outlets": [
-        "Helsingin Sanomat"
-      ],
-      "outlet_count": 1,
-      "duplicates": [],
-      "classification": {
-        "relevance": 1,
-        "finland_link": false,
-        "signal_type": "research",
-        "tone": "neutral",
-        "stakeholders": [],
-        "why_care": "Tuo esiin tekoälyn roolin matematiikassa ja sen vaikutuksen salauksen luotettavuuteen."
-      }
-    },
-    {
-      "outlet": "Helsingin Sanomat",
-      "feed": "Tuoreimmat",
-      "title": "Tekoäly | Tekoäly muuttaa yhteiskuntaa huomaamatta",
-      "lead": "Keskustelemme paljon siitä, mitä tekoäly voi tehdä hyväksemme, mutta liian vähän siitä, mitä se tekee meille.",
-      "link": "https://www.hs.fi/nakemys/art-2000012467703.html",
-      "published": "2026-12-14T17:15:00Z",
-      "keyword": "tekoäly",
-      "outlets": [
-        "Helsingin Sanomat"
-      ],
-      "outlet_count": 1,
-      "duplicates": [],
-      "classification": {
-        "relevance": 1,
-        "finland_link": true,
-        "signal_type": "opinion",
-        "tone": "neutral",
-        "stakeholders": [],
-        "why_care": "Korostaa tekoälyn vaikutuksia yhteiskuntaan ja herättää keskustelua sen mahdollisista haitoista."
       }
     },
     {
@@ -352,17 +268,41 @@
           "tutkijat",
           "Helsingin Sanomat"
         ],
-        "why_care": "Tutkimus tuo esiin tekoälyn kyvyt musiikin tuotannossa ja sen mahdolliset vaikutukset instrumenttien käyttöön."
+        "why_care": "Tutkimus tuo esiin tekoälyn kyvyt musiikkiteollisuudessa ja sen mahdolliset vaikutukset instrumenttien käyttöön."
       }
     },
     {
       "outlet": "Kauppalehti",
       "feed": "Pääuutiset",
-      "title": "Nvidia teki vuoden pohjan − Nasdaqin vuosi meni miinukselle",
-      "lead": "Korkopelot ja tekoälyhuolet painavat osakkeita.",
-      "link": "https://www.kauppalehti.fi/uutiset/a/704ea938-a088-4421-8f25-4bb6cfdbdc3f?utm_source=rss",
-      "published": "2026-12-15T21:25:00Z",
+      "title": "Metsäjätti UPM keksi jotain, mistä monet firmat vain haaveilevat",
+      "lead": "Tekoälyn avulla on helppo laatia nopeasti paljon uskottavan näköisiä raportteja. Jos laatua ei varmisteta, tuloksena on kuitenkin tauhkaa. Uudesta teknologiasta tulee työn tehostamisen sijaan sen jarru.",
+      "link": "https://www.kauppalehti.fi/uutiset/a/39ffa93a-0958-4e52-895b-c98f9a7b38e2?utm_source=rss",
+      "published": "2026-12-16T09:00:00Z",
       "keyword": "tekoäly",
+      "outlets": [
+        "Kauppalehti"
+      ],
+      "outlet_count": 1,
+      "duplicates": [],
+      "classification": {
+        "relevance": 2,
+        "finland_link": true,
+        "signal_type": "trend",
+        "tone": "critical",
+        "stakeholders": [
+          "UPM"
+        ],
+        "why_care": "Tuo esiin tekoälyn mahdolliset riskit ja haasteet liiketoiminnassa."
+      }
+    },
+    {
+      "outlet": "Kauppalehti",
+      "feed": "Pääuutiset",
+      "title": "Nvidiasta tihkuu nyt huolestuttavia tietoja: Uusia salasuhteita, numerokikkailun makua, kurssi –50% huipuista",
+      "lead": "Sirujätti Nvidia on mediatietojen mukaan tarjonnut suurasiakkailleen poikkeuksellisen edullisia rahoitus- ja maksuehtoja. Lisäksi toimitusjohtaja Jensen Huang myönsi viime viikolla kongressin suljetussa kuulemisessa uusia salasuhteita ulkomaisten naisten kanssa. Sijoittajien hermoilu on puolittanut yhtiön osakekurssin lokakuun huipuista.",
+      "link": "https://www.kauppalehti.fi/uutiset/a/13ec20ec-0ed4-4032-82c2-497a5e672323?utm_source=rss",
+      "published": "2026-12-16T12:36:00Z",
+      "keyword": "nvidia",
       "outlets": [
         "Kauppalehti"
       ],
@@ -371,43 +311,22 @@
       "classification": {
         "relevance": 1,
         "finland_link": false,
-        "signal_type": "trend",
-        "tone": "neutral",
-        "stakeholders": [],
-        "why_care": "Tuo esiin tekoälyn vaikutuksen osakemarkkinoihin ja sijoittajien huoliin."
-      }
-    },
-    {
-      "outlet": "Tekniikka&Talous",
-      "feed": "Uutiset",
-      "title": "ABB:ltä 200 miljoonan dollarin investoinnilla vastaus datakeskuskysyntään – Laajentaa lisäksi Vaasassa",
-      "lead": "Investoinnilla ABB:n on tarkoitus vastata datakeskusten ja teollisuuden sähköistämisen kasvavaan kysyntään.",
-      "link": "https://www.tekniikkatalous.fi/uutiset/a/563013b3-d94f-4c30-a079-f0a1e24b6098?utm_source=rss",
-      "published": "2026-12-15T14:15:07Z",
-      "keyword": "datakeskus",
-      "outlets": [
-        "Tekniikka&Talous"
-      ],
-      "outlet_count": 1,
-      "duplicates": [],
-      "classification": {
-        "relevance": 2,
-        "finland_link": true,
-        "signal_type": "launch",
-        "tone": "neutral",
+        "signal_type": "crisis",
+        "tone": "critical",
         "stakeholders": [
-          "ABB"
+          "Nvidia",
+          "Jensen Huang"
         ],
-        "why_care": "Investointi vahvistaa Suomen asemaa datakeskusten infrastruktuurin kehittämisessä."
+        "why_care": "Nostaa esiin sijoittajien huolenaiheita ja mahdollisia mainehaittoja teknologiayrityksille."
       }
     },
     {
       "outlet": "MTV Uutiset",
       "feed": "Uusimmat",
-      "title": "Stubbilta vakava puheenvuoro tekoälyn vaaroista: \"Olemme tulossa kohti sitä hetkeä\"",
-      "lead": "Presidentti Stubbin mukaan tekoälyä täytyy säännellä ja kontrolloida.",
-      "link": "https://www.mtvuutiset.fi/artikkeli/stubbilta-vakava-puheenvuoro-tekoalyn-vaaroista-olemme-tulossa-kohti-sita-hetkea/9435766",
-      "published": "2026-12-15T14:31:38Z",
+      "title": "Stubbilta pelottava ennustus maailman johtajien edessä – nyt puhuvat asiantuntijat",
+      "lead": "Helsingin yliopiston professorit avaavat, mistä presidentti Stubbin varoitus tekoälystä kertoo.",
+      "link": "https://www.mtvuutiset.fi/artikkeli/stubbilta-pelottava-ennustus-maailman-johtajien-edessa-nyt-puhuvat-asiantuntijat/9436056",
+      "published": "2026-12-16T08:34:46Z",
       "keyword": "tekoäly",
       "outlets": [
         "MTV Uutiset"
@@ -415,14 +334,15 @@
       "outlet_count": 1,
       "duplicates": [],
       "classification": {
-        "relevance": 2,
+        "relevance": 1,
         "finland_link": true,
         "signal_type": "opinion",
-        "tone": "critical",
+        "tone": "neutral",
         "stakeholders": [
-          "Stubb"
+          "Stubbi",
+          "Helsingin yliopisto"
         ],
-        "why_care": "Korostaa tekoälyn sääntelyn ja kontrollin tarpeellisuutta, mikä voi vaikuttaa tuleviin poliittisiin päätöksiin."
+        "why_care": "Tuo esiin asiantuntijoiden näkemyksiä tekoälyn riskeistä ja sen vaikutuksista kansainväliseen politiikkaan."
       }
     },
     {
@@ -445,9 +365,9 @@
         "tone": "critical",
         "stakeholders": [
           "Stub",
-          "Venäjä"
+          "Venäjän ulkoministeri"
         ],
-        "why_care": "Nostaa esiin tekoälyn riskit ja niiden merkityksen kansallisessa keskustelussa."
+        "why_care": "Nostaa esiin tekoälyn riskit ja niiden vaikutukset kansalliselle turvallisuudelle."
       }
     },
     {
@@ -471,7 +391,7 @@
         "stakeholders": [
           "Mikko Hyppönen"
         ],
-        "why_care": "Korostaa tekoälyn mahdollisia uhkia ja haasteita tietoturvassa."
+        "why_care": "Korostaa tekoälyn mahdollisia uhkia tietoturvassa ja herättää keskustelua asiantuntijoiden roolista tulevaisuudessa."
       }
     },
     {
@@ -519,7 +439,7 @@
         "stakeholders": [
           "Meta"
         ],
-        "why_care": "Tuo esiin tekoälyratkaisujen tietoturvahuolia, jotka voivat vaikuttaa käyttäjien luottamukseen."
+        "why_care": "Tuo esiin tekoälyratkaisujen tietoturvahaasteet, jotka voivat vaikuttaa käyttäjien luottamukseen."
       }
     },
     {
@@ -567,7 +487,7 @@
         "stakeholders": [
           "viranomainen"
         ],
-        "why_care": "Tuo esiin tekoälyn aiheuttamat tietoturvariskit ja niiden nopean kehittymisen Suomessa."
+        "why_care": "Korostaa tekoälyn aiheuttamia tietoturvariskejä ja niiden nopeaa kehittymistä Suomessa."
       }
     },
     {
@@ -586,13 +506,13 @@
       "classification": {
         "relevance": 2,
         "finland_link": true,
-        "signal_type": "trend",
+        "signal_type": "launch",
         "tone": "neutral",
         "stakeholders": [
           "Mikko",
           "Ilta-Sanomat"
         ],
-        "why_care": "Kuvastaa tekoälyn kasvavaa roolia turvallisuusteknologiana suomalaisissa kaupoissa."
+        "why_care": "Tuo esiin tekoälyn käytön myymälävarkauksien ehkäisyssä ja sen vaikutukset kaupalliseen turvallisuuteen."
       }
     },
     {
@@ -639,7 +559,7 @@
         "signal_type": "trend",
         "tone": "neutral",
         "stakeholders": [],
-        "why_care": "Muutos tekoälysisällöissä voi vaikuttaa sisällöntuotannon laatuun ja kuluttajien kokemuksiin."
+        "why_care": "Viittaa tekoälyn kehitykseen ja sen vaikutuksiin sisällöntuotannossa."
       }
     },
     {
@@ -732,10 +652,10 @@
           "OpenAI",
           "Apple"
         ],
-        "why_care": "Oikeusriita voi vaikuttaa merkittävästi tekoälyalan yritysten liiketoimintamalleihin ja innovaatioihin."
+        "why_care": "Oikeusriita voi vaikuttaa merkittävästi tekoälyn kehitykseen ja liiketoimintamalleihin."
       }
     }
   ],
-  "classified_at": "2026-12-16T00:54:41+02:00",
+  "classified_at": "2026-12-16T16:10:11+02:00",
   "model": "gpt-4o-mini"
 }
