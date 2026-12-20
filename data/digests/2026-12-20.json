@@ -1,0 +1,385 @@
+{
+  "date": "2026-12-20",
+  "topic": "Tekoäly Suomessa",
+  "summary": [
+    "Helsingin yliopiston suosittu tekoälykurssi laajenee, tavoitteena opettaa tekoälyn perusteet prosentille maailman väestöstä, mikä voi vaikuttaa työmarkkinoihin Suomessa.",
+    "Metan tekoälysovelluksen saapuminen Suomeen herättää tietoturvahuolia, jotka voivat vaikuttaa käyttäjien luottamukseen ja sovelluksen käyttöön.",
+    "Tekoälyn käyttö myymälävarkauksien ehkäisyssä Espoossa voi muuttaa kaupan turvallisuusratkaisuja ja vaikuttaa rikollisuuden torjuntaan kaupallisessa ympäristössä."
+  ],
+  "top_signals": [
+    {
+      "title": "Stubb ja valtiojohtajat saivat hurjia tietoja – ihmis­kuntaa uhkaa skenaario, josta ollaan hyvin huolissaan",
+      "lead": "Tekoäly-yhtiön perustaja pelkää, että tekoäly voi surmata tulevina vuosina suuren määrän ihmisiä. Taustalla on paljon huolestuttavia tietoja, joita IS selvitti. Myös tasavallan presidentti Alexander Stubb on varoittanut katastrofista, ja kulisseissa Suomen valtiojohto on aidosti huolissaan tilanteesta.",
+      "link": "https://www.is.fi/politiikka/art-2000012480454.html",
+      "outlet": "Ilta-Sanomat",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 3,
+      "finland_link": true,
+      "signal_type": "opinion",
+      "tone": "critical",
+      "stakeholders": [
+        "Alexander Stubb"
+      ],
+      "why_care": "Tuo esiin tekoälyn mahdolliset uhkat ja herättää keskustelua sen sääntelystä ja käytöstä."
+    },
+    {
+      "title": "Koulu | Helsingin yliopiston kaikkien aikojen suosituin kurssi saa jatkoa – järjestäjien tavoitteena opettaa tekoälyn perusteet prosentille maailman väestöstä",
+      "lead": "Building AI on maksuton ja kaikille avoin verkkokurssi.",
+      "link": "https://www.hs.fi/teknologia/art-2000006676205.html",
+      "outlet": "Helsingin Sanomat",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 2,
+      "finland_link": true,
+      "signal_type": "research",
+      "tone": "positive",
+      "stakeholders": [
+        "Helsingin yliopisto"
+      ],
+      "why_care": "Kurssi edistää tekoälyn osaamista laajasti ja voi vaikuttaa tulevaisuuden työmarkkinoihin Suomessa."
+    },
+    {
+      "title": "Metan kohuttu tekoäly­sovellus saapui Suomeen – yksi olennainen kysymys jää vaille vastausta",
+      "lead": "Kohuttuun tekoälyagenttiin on yhdistetty useita tietoturvahuolia.",
+      "link": "https://www.is.fi/digitoday/art-2000012465949.html",
+      "outlet": "Ilta-Sanomat",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 2,
+      "finland_link": true,
+      "signal_type": "crisis",
+      "tone": "critical",
+      "stakeholders": [
+        "Meta"
+      ],
+      "why_care": "Tuo esiin tekoälyratkaisujen tietoturvahuolia, jotka voivat vaikuttaa käyttäjien luottamukseen."
+    },
+    {
+      "title": "Uudenlainen uhka näkyy suomalais­firmoissa: ”Ei ole pysynyt kehityksen tahdissa”",
+      "lead": "Mitä tapahtuu, jos tekoälyn tekemä päätös osoittautuu vääräksi? Yrityksissä ei ole aina selvää, pystytäänkö tilanne enää palauttamaan ennalleen.",
+      "link": "https://www.is.fi/digitoday/art-2000012463331.html",
+      "outlet": "Ilta-Sanomat",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 2,
+      "finland_link": true,
+      "signal_type": "crisis",
+      "tone": "critical",
+      "stakeholders": [
+        "suomalaisfirmat"
+      ],
+      "why_care": "Korostaa tekoälyn päätöksenteon riskejä ja niiden vaikutuksia suomalaisiin yrityksiin."
+    },
+    {
+      "title": "Nyt se tapahtui Suomessakin – viran­omainen vahvistaa ikävän ilmiön",
+      "lead": "Tekoälyagentit kykenevät tekemään tietomurroista huomattavasti aiempaa nopeampia.",
+      "link": "https://www.is.fi/digitoday/art-2000012461875.html",
+      "outlet": "Ilta-Sanomat",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 2,
+      "finland_link": true,
+      "signal_type": "crisis",
+      "tone": "critical",
+      "stakeholders": [
+        "viranomainen"
+      ],
+      "why_care": "Tuo esiin tekoälyagenttien aiheuttamat tietoturvariskit ja niiden nopeuden, mikä voi vaikuttaa laajasti organisaatioiden turvallisuuskäytäntöihin."
+    },
+    {
+      "title": "Mikko, 57, sujautti kaljat reppuunsa – näin tekoäly käräytti hänet",
+      "lead": "Myymälävarkaille on ikäviä uutisia. Suomalaiskaupoissa on jo käytössä uutta teknologiaa, jota IS:n toimittaja pääsi testaamaan käytännössä.",
+      "link": "https://www.is.fi/digitoday/art-2000012455165.html",
+      "outlet": "Ilta-Sanomat",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 2,
+      "finland_link": true,
+      "signal_type": "trend",
+      "tone": "neutral",
+      "stakeholders": [
+        "Mikko",
+        "Ilta-Sanomat"
+      ],
+      "why_care": "Tuo esiin tekoälyn käytön kaupallisessa ympäristössä ja sen vaikutukset rikollisuuden torjunnassa."
+    },
+    {
+      "title": "Espoolaisessa kaupassa on käytössä uusi keino napata myymälävaras jo ennen kassalle tuloa",
+      "lead": "Ruokakaupassa asioivan ihmisen tietynlainen käytös voi nykyään herättää henkilökunnan huomion jo kauan ennen kassalle saapumista. Tässä auttaa tekoäly.",
+      "link": "https://www.is.fi/digitoday/art-2000012449707.html",
+      "outlet": "Ilta-Sanomat",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 2,
+      "finland_link": true,
+      "signal_type": "launch",
+      "tone": "neutral",
+      "stakeholders": [
+        "Espoo",
+        "Ilta-Sanomat"
+      ],
+      "why_care": "Esittelee tekoälyn käytön myymälävarkauksien ehkäisyssä, mikä voi vaikuttaa kaupan turvallisuusratkaisuihin."
+    },
+    {
+      "title": "Tekoäly | Ystäväsi älykello saattaa pian tehdä yhteen­vedon kaikesta, mitä sanot",
+      "lead": "Applen uusin älykello ja Amazonin uusi ranneke käyttävät tekoälyohjelmistoa puheen kuuntelemiseen ja siitä tehtäviin tiivistelmiin. Tallennetuiksi tulleet ihmiset eivät ilahtuneet asiasta.",
+      "link": "https://www.hs.fi/visio/art-2000012481530.html",
+      "outlet": "Helsingin Sanomat",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 2,
+      "finland_link": false,
+      "signal_type": "launch",
+      "tone": "neutral",
+      "stakeholders": [],
+      "why_care": "Herättää huolta tekoälyn käytöstä henkilökohtaisissa laitteissa ja sen vaikutuksista yksityisyyteen."
+    },
+    {
+      "title": "Mies kysyi tekoälyltä kävelyreittiä: Seurasi sokeasti, syöksyi kalliolta alas ja melkein kuoli – Puolet kylkiluista palasina: Näin kaikki tapahtui",
+      "lead": "Kielimalli ehdotti Scott DeCordovalle ”paikallisten” suosimaa reittiä. Se meinasi maksaa hänen henkensä.",
+      "link": "https://www.tekniikkatalous.fi/uutiset/a/a2786735-10e0-4593-8e3b-ef261ff4ce61?utm_source=rss",
+      "outlet": "Tekniikka&Talous",
+      "outlets": [
+        "Tekniikka&Talous"
+      ],
+      "outlet_count": 1,
+      "relevance": 2,
+      "finland_link": false,
+      "signal_type": "crisis",
+      "tone": "critical",
+      "stakeholders": [],
+      "why_care": "Tuo esiin tekoälyn mahdolliset vaarat ja riskit käyttäjille, erityisesti navigointipalveluissa."
+    },
+    {
+      "title": "Venäjä toteutti tekoälyllä iljettävän petoksen ulkomaille: ”Saat 3000 dollaria kuussa” – Totuus: 70 ihmistä tykinruuaksi",
+      "lead": "Anthropic, Open AI ja Meta paljastivat tiistaina Venäjän heidän alustoillaan harjoittaman operaation.",
+      "link": "https://www.tekniikkatalous.fi/uutiset/a/d3702b35-1c76-4c59-a294-d1e20963e2fc?utm_source=rss",
+      "outlet": "Tekniikka&Talous",
+      "outlets": [
+        "Tekniikka&Talous"
+      ],
+      "outlet_count": 1,
+      "relevance": 2,
+      "finland_link": false,
+      "signal_type": "crisis",
+      "tone": "critical",
+      "stakeholders": [
+        "Venäjä",
+        "Anthropic",
+        "Open AI",
+        "Meta"
+      ],
+      "why_care": "Paljastaa tekoälyn väärinkäytön ja sen vakavat seuraukset kansainvälisessä kontekstissa."
+    },
+    {
+      "title": "Microsoftilta hätähuuto: Näin tekoäly kääntyy ihmistä vastaan – merkit jo ilmassa",
+      "lead": "Teknologiajätti esittää 5 askelta turvallisempaan tulevaisuuteen.",
+      "link": "https://www.is.fi/digitoday/art-2000012467215.html",
+      "outlet": "Ilta-Sanomat",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 2,
+      "finland_link": false,
+      "signal_type": "opinion",
+      "tone": "critical",
+      "stakeholders": [
+        "Microsoft"
+      ],
+      "why_care": "Korostaa tekoälyn mahdollisia uhkia ja turvallisuuskysymyksiä, mikä voi vaikuttaa julkiseen keskusteluun ja sääntelyyn."
+    }
+  ],
+  "other_signals": [
+    {
+      "title": "Tekoäly | Kolme suomalaista kertoo elämästä, jossa tekoäly hoitaa ostokset, varaukset ja Wilma-viestit",
+      "lead": "Marja Konttisen lomamatka pelastui, kun tekoälyassistentti muistutti häntä puuttuvasta maahantuloluvasta. Kolme suomalaista kertoo, miten Muse, Dot, Instinct ja muut tekoälyapurit helpottavat niin työtä kuin arkea.",
+      "link": "https://www.hs.fi/visio/art-2000012462191.html",
+      "outlet": "Helsingin Sanomat",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": true,
+      "signal_type": "opinion",
+      "tone": "neutral",
+      "stakeholders": [
+        "Marja Konttinen"
+      ],
+      "why_care": "Kuvastaa suomalaisten kokemuksia tekoälyn käytöstä arjessa ja sen vaikutusta päivittäisiin toimiin."
+    },
+    {
+      "title": "Tutkijat opettivat tekoälyn matkimaan kitaran säröääniä lähes täydellisesti, mutta HS:n musiikkitoimittaja kuuli silti eron – Testaa, tunnistatko aidon äänen",
+      "lead": "Isot ja painavat kitaravahvistimet voivat jäädä pian tarpeettomiksi.",
+      "link": "https://www.hs.fi/teknologia/art-2000006407303.html",
+      "outlet": "Helsingin Sanomat",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": true,
+      "signal_type": "research",
+      "tone": "neutral",
+      "stakeholders": [],
+      "why_care": "Tutkimus tuo esiin tekoälyn kyvyt musiikkiteollisuudessa ja sen mahdolliset vaikutukset perinteisiin instrumentteihin."
+    },
+    {
+      "title": "Tässä on Helsingin pörssistä 3 ostamisen arvoista yhtiötä, joita jatkuva tekoälysohjo ei onneksi koske",
+      "lead": "Tuntuuko elämä AI-sohjolta? Tekoälyä voi paeta pikkujouluihin, joulutorille tai joulusaunaan, ja kaikkiin näihin liittyen löytyy Helsingin pörssistä sopiva ostopaperi.",
+      "link": "https://www.tekniikkatalous.fi/uutiset/a/d25ee7d3-0508-4fe5-8398-cfc4384c775e?utm_source=rss",
+      "outlet": "Tekniikka&Talous",
+      "outlets": [
+        "Tekniikka&Talous"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": true,
+      "signal_type": "trend",
+      "tone": "neutral",
+      "stakeholders": [
+        "Helsingin pörssi"
+      ],
+      "why_care": "Keskustelu tekoälyn vaikutuksista sijoitusmarkkinoilla voi vaikuttaa sijoittajien päätöksiin."
+    },
+    {
+      "title": "Mikko Hyppöseltä raju ennustus – kokonainen ammatti­ryhmä katoaa pian",
+      "lead": "Tietoturva-asiantuntija Mikko Hyppönen ennusti tekoälyn hakkerointikyvyt vuosia ennen kuin muut asiantuntijat uskoivat niihin.",
+      "link": "https://www.is.fi/digitoday/art-2000012467597.html",
+      "outlet": "Ilta-Sanomat",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": true,
+      "signal_type": "opinion",
+      "tone": "critical",
+      "stakeholders": [
+        "Mikko Hyppönen"
+      ],
+      "why_care": "Korostaa tekoälyn mahdollisia uhkia ja haasteita tietoturvassa."
+    },
+    {
+      "title": "Tekoäly | Meidän on opittava rakastamaan älyä, jota emme ymmärrä",
+      "lead": "Tekoälyn kehitys tekee matemaatikoista tarpeellisempia kuin koskaan, sillä jonkun on pystyttävä puhumaan tämän vierauden kanssa.",
+      "link": "https://www.hs.fi/kulttuuri/art-2000012467171.html",
+      "outlet": "Helsingin Sanomat",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": false,
+      "signal_type": "opinion",
+      "tone": "neutral",
+      "stakeholders": [],
+      "why_care": "Korostaa tekoälyn ymmärtämisen ja asiantuntemuksen merkitystä tulevaisuuden työmarkkinoilla."
+    },
+    {
+      "title": "Vilppi opinnoissa | Teko­äly­vilppi riivaa korkea­koulu­opetusta joka puolella maailmaa",
+      "lead": "Ranskalaisopiskelijoista 47 prosenttia myönsi käyttäneensä tekoälyä luvatta. Ruotsissa tekoälyvilpistä rangaistujen määrä on kasvanut huikeaa tahtia.",
+      "link": "https://www.hs.fi/maailma/art-2000012488091.html",
+      "outlet": "Helsingin Sanomat",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": false,
+      "signal_type": "trend",
+      "tone": "critical",
+      "stakeholders": [],
+      "why_care": "Tuo esiin tekoälyn aiheuttamat haasteet ja riskit korkeakouluopetuksessa."
+    },
+    {
+      "title": "Tekoäly | Tekoälyn aikakaudella tarvitaan käsityötä",
+      "lead": "Käsityötä tarvitaan myös innovaatioiden kehittämiseen, ja tekoälyn aikakausi tekee tämän merkityksen aiempaa näkyvämmäksi.",
+      "link": "https://www.hs.fi/mielipide/art-2000012477404.html",
+      "outlet": "Helsingin Sanomat",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": false,
+      "signal_type": "opinion",
+      "tone": "neutral",
+      "stakeholders": [],
+      "why_care": "Korostaa käsityön merkitystä tekoälyn aikakaudella, mikä voi vaikuttaa innovaatioiden kehittämiseen."
+    },
+    {
+      "title": "Anthropic teki avauksen biologian tutkijoille – nyt on apurahaa tarjolla",
+      "lead": "Anthropicin uusi avaus on varoituslaukaus tutkijoille, The New York Times kirjoittaa.",
+      "link": "https://www.is.fi/digitoday/art-2000012487784.html",
+      "outlet": "Ilta-Sanomat",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": false,
+      "signal_type": "opinion",
+      "tone": "neutral",
+      "stakeholders": [],
+      "why_care": "Herättää keskustelua tekoälyn ja biologian rajapinnoista sekä tutkimusrahoituksen merkityksestä."
+    },
+    {
+      "title": "Ari teki karmivan havainnon tekoälyn kehityksestä",
+      "lead": "Eri testaajien saamat tulokset eivät ole aina yksiselitteisiä, mutta ne herättävät tärkeitä kysymyksiä.",
+      "link": "https://www.is.fi/digitoday/art-2000012485257.html",
+      "outlet": "Ilta-Sanomat",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": false,
+      "signal_type": "opinion",
+      "tone": "neutral",
+      "stakeholders": [],
+      "why_care": "Herättää keskustelua tekoälyn kehityksen epäselvyyksistä ja haasteista."
+    },
+    {
+      "title": "Tekoälysisältöihin tulee muutos, jota ihmis­silmä ei huomaa",
+      "lead": "Deadline oli keskiviikko.",
+      "link": "https://www.is.fi/digitoday/art-2000012449839.html",
+      "outlet": "Ilta-Sanomat",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": false,
+      "signal_type": "trend",
+      "tone": "neutral",
+      "stakeholders": [],
+      "why_care": "Viittaa tekoälyn kehitykseen ja sen vaikutuksiin sisällöntuotannossa."
+    }
+  ],
+  "stats": {
+    "feeds": 11,
+    "items_fetched": 513,
+    "signals": 21,
+    "classifier_model": "gpt-4o-mini",
+    "summary_model": "gpt-4o"
+  }
+}
