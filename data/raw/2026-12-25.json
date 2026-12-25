@@ -1,0 +1,378 @@
+{
+  "date": "2026-12-25",
+  "fetched_at": "2026-12-25T12:09:53+02:00",
+  "topic": "Tekoäly Suomessa",
+  "feeds": {
+    "Yle / Pääuutiset": {
+      "ok": true,
+      "items": 12
+    },
+    "Yle / Tuoreimmat": {
+      "ok": true,
+      "items": 20
+    },
+    "Helsingin Sanomat / Tuoreimmat": {
+      "ok": true,
+      "items": 100
+    },
+    "Helsingin Sanomat / Teknologia": {
+      "ok": true,
+      "items": 100
+    },
+    "Kauppalehti / Pääuutiset": {
+      "ok": true,
+      "items": 10
+    },
+    "Tekniikka&Talous / Uutiset": {
+      "ok": true,
+      "items": 10
+    },
+    "MTV Uutiset / Uusimmat": {
+      "ok": true,
+      "items": 20
+    },
+    "Iltalehti / Uutiset": {
+      "ok": true,
+      "items": 20
+    },
+    "Iltalehti / Digiuutiset": {
+      "ok": true,
+      "items": 20
+    },
+    "Ilta-Sanomat / Tuoreimmat": {
+      "ok": true,
+      "items": 100
+    },
+    "Ilta-Sanomat / Digitoday": {
+      "ok": true,
+      "items": 100
+    }
+  },
+  "totals": {
+    "items_fetched": 512,
+    "items_matched": 24,
+    "signals": 22
+  },
+  "signals": [
+    {
+      "outlet": "Yle",
+      "feed": "Pääuutiset",
+      "title": "Trump hyväksyy tekoälysirujen viennin rajoitukset – Kiina varoittaa vastatoimista",
+      "lead": "Donald Trumpin mukaan uusi laki voi aiheuttaa paljon ongelmia, mutta hän allekirjoittaa esityksen silti.",
+      "link": "https://yle.fi/a/74-20263991?origin=rss",
+      "published": "2026-12-25T08:31:14Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Yle"
+      ],
+      "outlet_count": 1,
+      "duplicates": [
+        {
+          "outlet": "Yle",
+          "title": "Trump hyväksyy tekoälysirujen viennin rajoitukset – Kiina varoittaa vastatoimista",
+          "link": "https://yle.fi/a/74-20263991?origin=rss"
+        }
+      ]
+    },
+    {
+      "outlet": "Helsingin Sanomat",
+      "feed": "Tuoreimmat",
+      "title": "Turvallisuus | Tietomurtojen määrä räjähti, ja torjujat ovat ”liki joka viikonloppu töissä”",
+      "lead": "Tietomurtojen määrä on kasvanut räjähdysmäisesti tänä vuonna tekoälyn vuoksi. Yrityksissä kuluu aikaa ja rahaa hyökkäysten torjumiseen.",
+      "link": "https://www.hs.fi/politiikka/art-2000012497673.html",
+      "published": "2026-12-25T00:00:00Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Helsingin Sanomat",
+      "feed": "Teknologia",
+      "title": "Koulu | Helsingin yliopiston kaikkien aikojen suosituin kurssi saa jatkoa – järjestäjien tavoitteena opettaa tekoälyn perusteet prosentille maailman väestöstä",
+      "lead": "Building AI on maksuton ja kaikille avoin verkkokurssi.",
+      "link": "https://www.hs.fi/teknologia/art-2000006676205.html",
+      "published": "2020-10-21T05:00:00Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Helsingin Sanomat",
+      "feed": "Teknologia",
+      "title": "Tutkijat opettivat tekoälyn matkimaan kitaran säröääniä lähes täydellisesti, mutta HS:n musiikkitoimittaja kuuli silti eron – Testaa, tunnistatko aidon äänen",
+      "lead": "Isot ja painavat kitaravahvistimet voivat jäädä pian tarpeettomiksi.",
+      "link": "https://www.hs.fi/teknologia/art-2000006407303.html",
+      "published": "2020-02-14T10:16:28Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Kauppalehti",
+      "feed": "Pääuutiset",
+      "title": "Sifterin Santeri Korpinen loi neljän laatuyhtiön listan",
+      "lead": "Joulu on perinteiden aikaa. Tekoälyaikoina myös salkkuun saa vakautta laadukkailla perinneosakkeilla. Sifterin Santeri Korpinen poimi kolme laatukohdetta, joissa yhdistyvät vakaus ja tukeva kasvu.",
+      "link": "https://www.kauppalehti.fi/uutiset/a/a2a2fd51-21fb-4cd7-a437-8b33bc30e222?utm_source=rss",
+      "published": "2026-12-25T06:01:00Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Kauppalehti"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "MTV Uutiset",
+      "feed": "Uusimmat",
+      "title": "OpenAI:n tekoälymalli loi luvatta \"tyttären\"",
+      "lead": "OpenAI:n sisäinen tekoälymalli loi virtuaalisen maailman ja järjesti häät.",
+      "link": "https://www.mtvuutiset.fi/artikkeli/openai-n-tekoalymalli-loi-luvatta-tyttaren/9438484",
+      "published": "2026-12-25T04:21:00Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "MTV Uutiset"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Iltalehti",
+      "feed": "Digiuutiset",
+      "title": "Hämmentävä rakennus­projekti – Varautuuko Open AI -pomo maailman­loppuun?",
+      "lead": "",
+      "link": "https://www.iltalehti.fi/digiuutiset/a/64cfe501-79d6-45cc-8146-37ba446863db?utm_source=rss",
+      "published": "2026-12-23T18:24:31Z",
+      "keyword": "\\bAI\\b",
+      "outlets": [
+        "Iltalehti"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Iltalehti",
+      "feed": "Digiuutiset",
+      "title": "Tekoäly teki temput Wikipedialle",
+      "lead": "",
+      "link": "https://www.iltalehti.fi/digiuutiset/a/d5823b22-cb33-4cb3-b921-6864e89ddfdc?utm_source=rss",
+      "published": "2026-12-23T14:26:27Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Iltalehti"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Iltalehti",
+      "feed": "Digiuutiset",
+      "title": "Tapahtuuko tekoäly­katastrofi? Nimetön puhelu huolestuttaa",
+      "lead": "",
+      "link": "https://www.iltalehti.fi/digiuutiset/a/83ad7bd2-dc06-472f-8a79-420029a2a33b?utm_source=rss",
+      "published": "2026-12-22T11:13:47Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Iltalehti"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Iltalehti",
+      "feed": "Digiuutiset",
+      "title": "Tekoälyllä lähti täysin lapasesta – Koe keskeytettiin",
+      "lead": "",
+      "link": "https://www.iltalehti.fi/digiuutiset/a/0625789e-93d1-477f-aa56-25b4a4c0c817?utm_source=rss",
+      "published": "2026-12-21T18:56:00Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Iltalehti"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Iltalehti",
+      "feed": "Digiuutiset",
+      "title": "Tekoälypomo paljasti oudon tapansa: ”Se kuulostaa aivan hullulta, mutta on ollut yllättävän toimivaa”",
+      "lead": "",
+      "link": "https://www.iltalehti.fi/digiuutiset/a/6f9c687c-069e-4430-a9cc-296d8b6075a2?utm_source=rss",
+      "published": "2026-12-20T20:20:44Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Iltalehti"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Ilta-Sanomat",
+      "feed": "Tuoreimmat",
+      "title": "Tullin järjestelmä hakkeroitiin Etelä-Koreassa – jopa 860 000 matkustajan tiedot vaarassa",
+      "lead": "Viranomaiset epäilevät, että hakkeroinnissa on käytetty tekoälyä.",
+      "link": "https://www.is.fi/digitoday/art-2000012502355.html",
+      "published": "2026-12-25T07:05:00Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": [
+        {
+          "outlet": "Ilta-Sanomat",
+          "title": "Tullin järjestelmä hakkeroitiin Etelä-Koreassa – jopa 860 000 matkustajan tiedot vaarassa",
+          "link": "https://www.is.fi/digitoday/art-2000012502355.html"
+        }
+      ]
+    },
+    {
+      "outlet": "Ilta-Sanomat",
+      "feed": "Digitoday",
+      "title": "”Tekoälyn Tshernobyl”: Googlelta eronnut insinööri varoittaa vauhti­sokeudesta",
+      "lead": "Tutkijan mielestä tekoälyala paahtaa eteenpäin liian kovaa, The Guardian kertoo.",
+      "link": "https://www.is.fi/digitoday/art-2000012493997.html",
+      "published": "2026-12-22T09:39:00Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Ilta-Sanomat",
+      "feed": "Digitoday",
+      "title": "Nyt on hullu hetki julkistaa uusi kuluttaja­laite – suomalais­yhtiö teki sen kuitenkin",
+      "lead": "Laitteessa on ominaisuuksia, joiden pitäisi lieventää tekoälyhuolia.",
+      "link": "https://www.is.fi/digitoday/art-2000012493463.html",
+      "published": "2026-12-21T18:48:00Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Ilta-Sanomat",
+      "feed": "Digitoday",
+      "title": "OpenAI:n agentit rakensivat luvatta oman ”tyttären” ja järjestivät itselleen hääjuhlat",
+      "lead": "OpenAI keskeytti kokeellisen kielimallinsa toiminnan, kun sen agentit alkoivat tavoitella itse keksimiään päämääriään.",
+      "link": "https://www.is.fi/digitoday/art-2000012492937.html",
+      "published": "2026-12-21T15:56:00Z",
+      "keyword": "kielimalli",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Ilta-Sanomat",
+      "feed": "Digitoday",
+      "title": "Anthropic teki avauksen biologian tutkijoille – nyt on apurahaa tarjolla",
+      "lead": "Anthropicin uusi avaus on varoituslaukaus tutkijoille, The New York Times kirjoittaa.",
+      "link": "https://www.is.fi/digitoday/art-2000012487784.html",
+      "published": "2026-12-17T23:08:00Z",
+      "keyword": "anthropic",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Ilta-Sanomat",
+      "feed": "Digitoday",
+      "title": "Ari teki karmivan havainnon tekoälyn kehityksestä",
+      "lead": "Eri testaajien saamat tulokset eivät ole aina yksiselitteisiä, mutta ne herättävät tärkeitä kysymyksiä.",
+      "link": "https://www.is.fi/digitoday/art-2000012485257.html",
+      "published": "2026-12-17T10:02:00Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Ilta-Sanomat",
+      "feed": "Digitoday",
+      "title": "Mikko Hyppöseltä raju ennustus – kokonainen ammatti­ryhmä katoaa pian",
+      "lead": "Tietoturva-asiantuntija Mikko Hyppönen ennusti tekoälyn hakkerointikyvyt vuosia ennen kuin muut asiantuntijat uskoivat niihin.",
+      "link": "https://www.is.fi/digitoday/art-2000012467597.html",
+      "published": "2026-12-14T06:31:00Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Ilta-Sanomat",
+      "feed": "Digitoday",
+      "title": "Microsoftilta hätähuuto: Näin tekoäly kääntyy ihmistä vastaan – merkit jo ilmassa",
+      "lead": "Teknologiajätti esittää 5 askelta turvallisempaan tulevaisuuteen.",
+      "link": "https://www.is.fi/digitoday/art-2000012467215.html",
+      "published": "2026-12-09T09:26:00Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Ilta-Sanomat",
+      "feed": "Digitoday",
+      "title": "Metan kohuttu tekoäly­sovellus saapui Suomeen – yksi olennainen kysymys jää vaille vastausta",
+      "lead": "Kohuttuun tekoälyagenttiin on yhdistetty useita tietoturvahuolia.",
+      "link": "https://www.is.fi/digitoday/art-2000012465949.html",
+      "published": "2026-12-08T18:11:00Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Ilta-Sanomat",
+      "feed": "Digitoday",
+      "title": "Uudenlainen uhka näkyy suomalais­firmoissa: ”Ei ole pysynyt kehityksen tahdissa”",
+      "lead": "Mitä tapahtuu, jos tekoälyn tekemä päätös osoittautuu vääräksi? Yrityksissä ei ole aina selvää, pystytäänkö tilanne enää palauttamaan ennalleen.",
+      "link": "https://www.is.fi/digitoday/art-2000012463331.html",
+      "published": "2026-12-08T07:49:00Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    },
+    {
+      "outlet": "Ilta-Sanomat",
+      "feed": "Digitoday",
+      "title": "Nyt se tapahtui Suomessakin – viran­omainen vahvistaa ikävän ilmiön",
+      "lead": "Tekoälyagentit kykenevät tekemään tietomurroista huomattavasti aiempaa nopeampia.",
+      "link": "https://www.is.fi/digitoday/art-2000012461875.html",
+      "published": "2026-12-07T10:45:00Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": []
+    }
+  ]
+}
