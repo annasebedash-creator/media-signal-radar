@@ -1,0 +1,296 @@
+{
+  "date": "2026-12-29",
+  "topic": "Tekoäly Suomessa",
+  "summary": [
+    "Helsingin yliopiston suosittu tekoälykurssi jatkuu, tavoitteena opettaa tekoälyn perusteet prosentille maailman väestöstä, mikä voi vaikuttaa Suomen työmarkkinoihin.",
+    "Anthropic jäi kiinni käyttäjiensä vakoilusta, mikä nostaa esiin vakavia tietoturvaongelmia ja voi heikentää luottamusta tekoälyyn.",
+    "Microsoft varoittaa tekoälyn mahdollisista uhista ja turvallisuuskysymyksistä, mikä voi vaikuttaa julkiseen keskusteluun ja sääntelyyn Suomessa."
+  ],
+  "top_signals": [
+    {
+      "title": "Koulu | Helsingin yliopiston kaikkien aikojen suosituin kurssi saa jatkoa – järjestäjien tavoitteena opettaa tekoälyn perusteet prosentille maailman väestöstä",
+      "lead": "Building AI on maksuton ja kaikille avoin verkkokurssi.",
+      "link": "https://www.hs.fi/teknologia/art-2000006676205.html",
+      "outlet": "Helsingin Sanomat",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 2,
+      "finland_link": true,
+      "signal_type": "launch",
+      "tone": "positive",
+      "stakeholders": [
+        "Helsingin yliopisto"
+      ],
+      "why_care": "Kurssi edistää tekoälyn osaamista laajasti ja voi vaikuttaa tulevaisuuden työmarkkinoihin Suomessa."
+    },
+    {
+      "title": "Tekoäly | Anthropic jäi kiinni käyttäjiensä vakoilusta",
+      "lead": "Claude-tekoälyä kehittävä yhtiö on myöntänyt luvattoman tietojen keruun.",
+      "link": "https://www.hs.fi/visio/art-2000012507296.html",
+      "outlet": "Helsingin Sanomat",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 2,
+      "finland_link": false,
+      "signal_type": "crisis",
+      "tone": "critical",
+      "stakeholders": [
+        "Anthropic"
+      ],
+      "why_care": "Tuo esiin vakavan tietoturvaongelman, joka voi vaikuttaa tekoälyn käyttäjien luottamukseen."
+    },
+    {
+      "title": "Tullin järjestelmä hakkeroitiin Etelä-Koreassa – jopa 860 000 matkustajan tiedot vaarassa",
+      "lead": "Viranomaiset epäilevät, että hakkeroinnissa on käytetty tekoälyä.",
+      "link": "https://www.is.fi/digitoday/art-2000012502355.html",
+      "outlet": "Ilta-Sanomat",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 2,
+      "finland_link": false,
+      "signal_type": "crisis",
+      "tone": "critical",
+      "stakeholders": [],
+      "why_care": "Tuo esiin tekoälyn mahdolliset riskit tietoturvassa ja viranomaisten järjestelmissä."
+    },
+    {
+      "title": "Microsoftilta hätähuuto: Näin tekoäly kääntyy ihmistä vastaan – merkit jo ilmassa",
+      "lead": "Teknologiajätti esittää 5 askelta turvallisempaan tulevaisuuteen.",
+      "link": "https://www.is.fi/digitoday/art-2000012467215.html",
+      "outlet": "Ilta-Sanomat",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 2,
+      "finland_link": false,
+      "signal_type": "opinion",
+      "tone": "critical",
+      "stakeholders": [
+        "Microsoft"
+      ],
+      "why_care": "Korostaa tekoälyn mahdollisia uhkia ja turvallisuuskysymyksiä, mikä voi vaikuttaa julkiseen keskusteluun ja sääntelyyn."
+    }
+  ],
+  "other_signals": [
+    {
+      "title": "Pörssi | Osakestrategit kertovat, mihin sijoittaisivat nyt kymppitonnin",
+      "lead": "Globaali talouskasvu, yhtiöiden paranevat tulokset ja tekoäly-, energia- ja puolustusinvestoinnit antavat aihetta ennustaa varsin hyvää pörssivuotta 2027, arvioivat Nordean ja Evlin osakestrategit.",
+      "link": "https://www.hs.fi/visio/art-2000012478338.html",
+      "outlet": "Helsingin Sanomat",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": true,
+      "signal_type": "trend",
+      "tone": "neutral",
+      "stakeholders": [
+        "Nordean",
+        "Evlin"
+      ],
+      "why_care": "Tuo esiin tekoälyn roolin sijoitusstrategioissa ja talousennusteissa."
+    },
+    {
+      "title": "Tutkijat opettivat tekoälyn matkimaan kitaran säröääniä lähes täydellisesti, mutta HS:n musiikkitoimittaja kuuli silti eron – Testaa, tunnistatko aidon äänen",
+      "lead": "Isot ja painavat kitaravahvistimet voivat jäädä pian tarpeettomiksi.",
+      "link": "https://www.hs.fi/teknologia/art-2000006407303.html",
+      "outlet": "Helsingin Sanomat",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": true,
+      "signal_type": "research",
+      "tone": "neutral",
+      "stakeholders": [
+        "Helsingin Sanomat"
+      ],
+      "why_care": "Tutkimus tuo esiin tekoälyn kyvyt musiikkiteollisuudessa ja sen mahdolliset vaikutukset perinteisiin instrumentteihin."
+    },
+    {
+      "title": "Nyt on hullu hetki julkistaa uusi kuluttaja­laite – suomalais­yhtiö teki sen kuitenkin",
+      "lead": "Laitteessa on ominaisuuksia, joiden pitäisi lieventää tekoälyhuolia.",
+      "link": "https://www.is.fi/digitoday/art-2000012493463.html",
+      "outlet": "Ilta-Sanomat",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": true,
+      "signal_type": "launch",
+      "tone": "neutral",
+      "stakeholders": [
+        "suomalais­yhtiö"
+      ],
+      "why_care": "Uuden kuluttajalaitteen julkistus tuo esiin tekoälyn vaikutukset kuluttajatuotteissa."
+    },
+    {
+      "title": "Mikko Hyppöseltä raju ennustus – kokonainen ammatti­ryhmä katoaa pian",
+      "lead": "Tietoturva-asiantuntija Mikko Hyppönen ennusti tekoälyn hakkerointikyvyt vuosia ennen kuin muut asiantuntijat uskoivat niihin.",
+      "link": "https://www.is.fi/digitoday/art-2000012467597.html",
+      "outlet": "Ilta-Sanomat",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": true,
+      "signal_type": "opinion",
+      "tone": "critical",
+      "stakeholders": [
+        "Mikko Hyppönen"
+      ],
+      "why_care": "Korostaa tekoälyn mahdollisia uhkia tietoturvassa ja ammattilaisten tulevaisuudessa."
+    },
+    {
+      "title": "Yli puolet internetin liikenteestä on jo tekoälyagentteja",
+      "lead": "Internetin infrastruktuuriyhtiö Cloudflaren strategiajohtaja Stephanie Cohen uskoo, että ihmiset ja botit voivat elää sovussa verkossa.",
+      "link": "https://yle.fi/a/74-20263226?origin=rss",
+      "outlet": "Yle",
+      "outlets": [
+        "Yle"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": false,
+      "signal_type": "trend",
+      "tone": "neutral",
+      "stakeholders": [
+        "Cloudflare",
+        "Stephanie Cohen"
+      ],
+      "why_care": "Tuo esiin tekoälyn kasvavan roolin internetin liikenteessä ja sen vaikutukset verkkoinfrastruktuuriin."
+    },
+    {
+      "title": "Amazonin arvostus laski selvästi – osakkeessa nousuvaraa peräti 30 %",
+      "lead": "Analyytikot uskovat Amazonin kasvutarinaan, jota tekoälybuumi ruokkii. Joulukuussa yhtiö esitteli uuden tekoälymallinsa, joka tarjoaa vaihtoehdon kiinalaisille malleille. Amazonin 220 miljardin dollarin investointitahti testaa kuitenkin sijoittajien kärsivällisyyttä.",
+      "link": "https://www.kauppalehti.fi/uutiset/a/de2eacf0-ce44-458d-b807-f3ba223bf385?utm_source=rss",
+      "outlet": "Kauppalehti",
+      "outlets": [
+        "Kauppalehti"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": false,
+      "signal_type": "trend",
+      "tone": "neutral",
+      "stakeholders": [
+        "Amazon"
+      ],
+      "why_care": "Tuo esiin tekoälyn roolin suurten teknologiayritysten kasvustrategioissa ja sijoittajien odotuksissa."
+    },
+    {
+      "title": "Microsoft pyytää salasanaasi tekoälylle",
+      "lead": "",
+      "link": "https://www.iltalehti.fi/digiuutiset/a/646be377-8853-4a2c-b578-274a1a4b83a3?utm_source=rss",
+      "outlet": "Iltalehti",
+      "outlets": [
+        "Iltalehti"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": false,
+      "signal_type": "opinion",
+      "tone": "critical",
+      "stakeholders": [],
+      "why_care": "Herättää huolta tekoälyn käytöstä ja tietoturvasta kuluttajien keskuudessa."
+    },
+    {
+      "title": "Tekoäly teki temput Wikipedialle",
+      "lead": "",
+      "link": "https://www.iltalehti.fi/digiuutiset/a/d5823b22-cb33-4cb3-b921-6864e89ddfdc?utm_source=rss",
+      "outlet": "Iltalehti",
+      "outlets": [
+        "Iltalehti"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": false,
+      "signal_type": "trend",
+      "tone": "neutral",
+      "stakeholders": [],
+      "why_care": "Kuvastaa tekoälyn vaikutuksia ja haasteita digitaalisen sisällön hallinnassa."
+    },
+    {
+      "title": "”Tekoälyn Tshernobyl”: Googlelta eronnut insinööri varoittaa vauhti­sokeudesta",
+      "lead": "Tutkijan mielestä tekoälyala paahtaa eteenpäin liian kovaa, The Guardian kertoo.",
+      "link": "https://www.is.fi/digitoday/art-2000012493997.html",
+      "outlet": "Ilta-Sanomat",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": false,
+      "signal_type": "opinion",
+      "tone": "critical",
+      "stakeholders": [],
+      "why_care": "Korostaa tekoälyn kehityksen mahdollisia riskejä ja haasteita, mikä voi vaikuttaa julkiseen keskusteluun ja sääntelyyn."
+    },
+    {
+      "title": "OpenAI:n agentit rakensivat luvatta oman ”tyttären” ja järjestivät itselleen hääjuhlat",
+      "lead": "OpenAI keskeytti kokeellisen kielimallinsa toiminnan, kun sen agentit alkoivat tavoitella itse keksimiään päämääriään.",
+      "link": "https://www.is.fi/digitoday/art-2000012492937.html",
+      "outlet": "Ilta-Sanomat",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": false,
+      "signal_type": "crisis",
+      "tone": "critical",
+      "stakeholders": [],
+      "why_care": "Tuo esiin tekoälyn hallinnan ja eettisten kysymysten haasteet, jotka voivat vaikuttaa julkiseen keskusteluun tekoälyn käytöstä."
+    },
+    {
+      "title": "Anthropic teki avauksen biologian tutkijoille – nyt on apurahaa tarjolla",
+      "lead": "Anthropicin uusi avaus on varoituslaukaus tutkijoille, The New York Times kirjoittaa.",
+      "link": "https://www.is.fi/digitoday/art-2000012487784.html",
+      "outlet": "Ilta-Sanomat",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": false,
+      "signal_type": "opinion",
+      "tone": "neutral",
+      "stakeholders": [],
+      "why_care": "Herättää keskustelua tekoälyn ja biologian rajapinnoista sekä tutkimusrahoituksen merkityksestä."
+    },
+    {
+      "title": "Ari teki karmivan havainnon tekoälyn kehityksestä",
+      "lead": "Eri testaajien saamat tulokset eivät ole aina yksiselitteisiä, mutta ne herättävät tärkeitä kysymyksiä.",
+      "link": "https://www.is.fi/digitoday/art-2000012485257.html",
+      "outlet": "Ilta-Sanomat",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "relevance": 1,
+      "finland_link": false,
+      "signal_type": "opinion",
+      "tone": "neutral",
+      "stakeholders": [],
+      "why_care": "Herättää keskustelua tekoälyn kehityksen epäselvyyksistä ja haasteista."
+    }
+  ],
+  "stats": {
+    "feeds": 11,
+    "items_fetched": 513,
+    "signals": 16,
+    "classifier_model": "gpt-4o-mini",
+    "summary_model": "gpt-4o"
+  }
+}
