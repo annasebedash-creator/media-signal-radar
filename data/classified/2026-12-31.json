@@ -1,0 +1,533 @@
+{
+  "date": "2026-12-31",
+  "fetched_at": "2026-12-31T12:30:19+02:00",
+  "topic": "Tekoäly Suomessa",
+  "feeds": {
+    "Yle / Pääuutiset": {
+      "ok": true,
+      "items": 12
+    },
+    "Yle / Tuoreimmat": {
+      "ok": true,
+      "items": 20
+    },
+    "Helsingin Sanomat / Tuoreimmat": {
+      "ok": true,
+      "items": 100
+    },
+    "Helsingin Sanomat / Teknologia": {
+      "ok": true,
+      "items": 100
+    },
+    "Kauppalehti / Pääuutiset": {
+      "ok": true,
+      "items": 10
+    },
+    "Tekniikka&Talous / Uutiset": {
+      "ok": true,
+      "items": 10
+    },
+    "MTV Uutiset / Uusimmat": {
+      "ok": true,
+      "items": 20
+    },
+    "Iltalehti / Uutiset": {
+      "ok": true,
+      "items": 20
+    },
+    "Iltalehti / Digiuutiset": {
+      "ok": true,
+      "items": 20
+    },
+    "Ilta-Sanomat / Tuoreimmat": {
+      "ok": true,
+      "items": 100
+    },
+    "Ilta-Sanomat / Digitoday": {
+      "ok": true,
+      "items": 100
+    }
+  },
+  "totals": {
+    "items_fetched": 512,
+    "items_matched": 21,
+    "signals": 20
+  },
+  "signals": [
+    {
+      "outlet": "Yle",
+      "feed": "Pääuutiset",
+      "title": "”Suurin haaste, jonka lajimme on kohdannut” – Microsoftin tekoälyjohtaja teki 15 ennustetta vuodelle 2027",
+      "lead": "Mustafa Suleyman varoittaa, että ihmiskunta voi menettää superälyn hallinnan. Hän vaatii tekoälyn kehityksen hidastamista.",
+      "link": "https://yle.fi/a/74-20264580?origin=rss",
+      "published": "2026-12-31T09:26:25Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Yle"
+      ],
+      "outlet_count": 1,
+      "duplicates": [
+        {
+          "outlet": "Yle",
+          "title": "”Suurin haaste, jonka lajimme on kohdannut” – Microsoftin tekoälyjohtaja teki 15 ennustetta vuodelle 2027",
+          "link": "https://yle.fi/a/74-20264580?origin=rss"
+        }
+      ],
+      "classification": {
+        "relevance": 1,
+        "finland_link": false,
+        "signal_type": "opinion",
+        "tone": "critical",
+        "stakeholders": [
+          "Microsoft",
+          "Mustafa Suleyman"
+        ],
+        "why_care": "Tuo esiin huolen tekoälyn hallinnasta ja sen mahdollisista riskeistä ihmiskunnalle."
+      }
+    },
+    {
+      "outlet": "Helsingin Sanomat",
+      "feed": "Tuoreimmat",
+      "title": "Pääministerin avaus | Petteri Orpo ehdottaa datakeskusten hyvinvointirahastoa",
+      "lead": "Pääministeri on myös huolissaan poliittisen keskustelun kärjistymisestä ja käytöstapojen ontumisesta.",
+      "link": "https://www.hs.fi/politiikka/art-2000012512614.html",
+      "published": "2026-12-31T08:49:00Z",
+      "keyword": "datakeskus",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": [],
+      "classification": {
+        "relevance": 2,
+        "finland_link": true,
+        "signal_type": "regulation",
+        "tone": "neutral",
+        "stakeholders": [
+          "Petteri Orpo"
+        ],
+        "why_care": "Ehdotus datakeskusten hyvinvointirahastosta voi vaikuttaa merkittävästi tekoälyn infrastruktuurin kehittämiseen ja sääntelyyn Suomessa."
+      }
+    },
+    {
+      "outlet": "Helsingin Sanomat",
+      "feed": "Tuoreimmat",
+      "title": "Lääketiede | Tekoäly törmäsi ihmiseen",
+      "lead": "Tekoäly voi ratkaista vaikean matemaattisen ongelman kertaheitolla. Ihmisen sairauksien voittaminen on mutkikkaampaa, eikä kyse ole vain laskentatehon riittävyydestä.",
+      "link": "https://www.hs.fi/visio/art-2000012437322.html",
+      "published": "2026-12-31T07:00:00Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": [],
+      "classification": {
+        "relevance": 1,
+        "finland_link": false,
+        "signal_type": "opinion",
+        "tone": "neutral",
+        "stakeholders": [],
+        "why_care": "Keskustelu tekoälyn rajoitteista lääketieteessä voi vaikuttaa sen hyväksyntään ja käytön laajentamiseen."
+      }
+    },
+    {
+      "outlet": "Helsingin Sanomat",
+      "feed": "Tuoreimmat",
+      "title": "Musiikki | Suomalaiset eivät halua kuunnella tekoälymusiikkia, mutta silti sitä soitetaan kaupoissa",
+      "lead": "Ärrä-kioskeissa on kokeiltu tekoälymusiikkia. Suomalainen taustamusiikki­yrittäjä hämmästelee yritysten haluttomuutta maksaa musiikista.",
+      "link": "https://www.hs.fi/popkulttuuri/art-2000012393851.html",
+      "published": "2026-12-31T04:00:00Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": [],
+      "classification": {
+        "relevance": 1,
+        "finland_link": true,
+        "signal_type": "trend",
+        "tone": "neutral",
+        "stakeholders": [
+          "Ärrä-kioskit",
+          "suomalainen taustamusiikkiyrittäjä"
+        ],
+        "why_care": "Kuvastaa suomalaisten suhtautumista tekoälyyn musiikkialalla ja sen vaikutuksia liiketoimintaan."
+      }
+    },
+    {
+      "outlet": "Helsingin Sanomat",
+      "feed": "Tuoreimmat",
+      "title": "Kyberhyökkäykset | Hakkeri varasti Googlelta huipputekoälyjen koodia, FBI tutkii",
+      "lead": "Käyttäjien henkilökohtaisia tietoja ei ole vaarantunut, vaan riskit liittyvät uusimman tekoälyteknologian mahdolliseen joutumiseen vääriin käsiin.",
+      "link": "https://www.hs.fi/visio/art-2000012509506.html",
+      "published": "2026-12-30T07:04:00Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": [],
+      "classification": {
+        "relevance": 3,
+        "finland_link": false,
+        "signal_type": "crisis",
+        "tone": "critical",
+        "stakeholders": [
+          "Google",
+          "FBI"
+        ],
+        "why_care": "Kyberhyökkäys nostaa esiin tekoälyn turvallisuuskysymykset ja riskit, jotka voivat vaikuttaa laajasti alan kehitykseen."
+      }
+    },
+    {
+      "outlet": "Helsingin Sanomat",
+      "feed": "Teknologia",
+      "title": "Koulu | Helsingin yliopiston kaikkien aikojen suosituin kurssi saa jatkoa – järjestäjien tavoitteena opettaa tekoälyn perusteet prosentille maailman väestöstä",
+      "lead": "Building AI on maksuton ja kaikille avoin verkkokurssi.",
+      "link": "https://www.hs.fi/teknologia/art-2000006676205.html",
+      "published": "2020-10-21T05:00:00Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": [],
+      "classification": {
+        "relevance": 2,
+        "finland_link": true,
+        "signal_type": "launch",
+        "tone": "positive",
+        "stakeholders": [
+          "Helsingin yliopisto"
+        ],
+        "why_care": "Kurssi edistää tekoälyn osaamista laajasti ja voi vaikuttaa tulevaisuuden työmarkkinoihin Suomessa."
+      }
+    },
+    {
+      "outlet": "Helsingin Sanomat",
+      "feed": "Teknologia",
+      "title": "Tutkijat opettivat tekoälyn matkimaan kitaran säröääniä lähes täydellisesti, mutta HS:n musiikkitoimittaja kuuli silti eron – Testaa, tunnistatko aidon äänen",
+      "lead": "Isot ja painavat kitaravahvistimet voivat jäädä pian tarpeettomiksi.",
+      "link": "https://www.hs.fi/teknologia/art-2000006407303.html",
+      "published": "2020-02-14T10:16:28Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Helsingin Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": [],
+      "classification": {
+        "relevance": 1,
+        "finland_link": true,
+        "signal_type": "research",
+        "tone": "neutral",
+        "stakeholders": [
+          "Helsingin Sanomat"
+        ],
+        "why_care": "Tutkimus tuo esiin tekoälyn kyvyt musiikin tuotannossa ja sen mahdolliset vaikutukset instrumenttien käyttöön."
+      }
+    },
+    {
+      "outlet": "Kauppalehti",
+      "feed": "Pääuutiset",
+      "title": "Orpo väläyttää Suomeen uutta rahastoa – Esikuvana Norjan öljyrahasto",
+      "lead": "Orpon mukaan Suomi voisi ohjata datakeskusten tuottoja suomalaisille Norjan öljyrahaston malliin.",
+      "link": "https://www.kauppalehti.fi/uutiset/a/bcaa15aa-e181-42a1-bfa6-abb0064944b7?utm_source=rss",
+      "published": "2026-12-31T07:25:00Z",
+      "keyword": "datakeskus",
+      "outlets": [
+        "Kauppalehti"
+      ],
+      "outlet_count": 1,
+      "duplicates": [],
+      "classification": {
+        "relevance": 2,
+        "finland_link": true,
+        "signal_type": "regulation",
+        "tone": "neutral",
+        "stakeholders": [
+          "Orpo"
+        ],
+        "why_care": "Ehdotus datakeskusten tuottojen ohjaamisesta voisi vaikuttaa merkittävästi tekoälyn infrastruktuurin rahoitukseen Suomessa."
+      }
+    },
+    {
+      "outlet": "Tekniikka&Talous",
+      "feed": "Uutiset",
+      "title": "Suomeen nouseva datakeskus poiki SRV:lle uuden 25 M€ urakan",
+      "lead": "",
+      "link": "https://www.tekniikkatalous.fi/uutiset/a/05448ace-4a72-4838-9ba2-6ebba1db4631?utm_source=rss",
+      "published": "2026-12-31T09:15:00Z",
+      "keyword": "datakeskus",
+      "outlets": [
+        "Tekniikka&Talous"
+      ],
+      "outlet_count": 1,
+      "duplicates": [],
+      "classification": {
+        "relevance": 2,
+        "finland_link": true,
+        "signal_type": "launch",
+        "tone": "neutral",
+        "stakeholders": [
+          "SRV"
+        ],
+        "why_care": "Uutinen korostaa datakeskusten rakentamisen merkitystä ja investointeja Suomessa."
+      }
+    },
+    {
+      "outlet": "Tekniikka&Talous",
+      "feed": "Uutiset",
+      "title": "Suomen it-alalla tapahtui jotain erikoista: liikevaihto kasvoi 10 %, mutta työntekijöiden määrä väheni",
+      "lead": "Tietoala ry varoittaa, ettei Suomi saa jäädä pelkäksi kansainvälisen tekoälyteollisuuden palvelinsaliksi.",
+      "link": "https://www.tekniikkatalous.fi/uutiset/a/a880b437-2da3-40a6-ab46-a83cfc4b67dc?utm_source=rss",
+      "published": "2026-12-31T06:33:00Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Tekniikka&Talous"
+      ],
+      "outlet_count": 1,
+      "duplicates": [],
+      "classification": {
+        "relevance": 1,
+        "finland_link": true,
+        "signal_type": "trend",
+        "tone": "neutral",
+        "stakeholders": [
+          "Tietoala ry"
+        ],
+        "why_care": "Tuo esiin huolen kansainvälisen kilpailukyvyn ja tekoälyteollisuuden kehityksen merkityksestä Suomessa."
+      }
+    },
+    {
+      "outlet": "MTV Uutiset",
+      "feed": "Uusimmat",
+      "title": "Orpo ehdottaa Suomeen datakeskusrahastoa",
+      "lead": "Pääministeri Petteri Orpo nostaa uudenvuodentervehdyksessään esille viime aikojen tapahtumia, mutta myös datakeskusten kansallisen hyvinvointirahaston.",
+      "link": "https://www.mtvuutiset.fi/artikkeli/orpo-ehdottaa-suomeen-datakeskusrahastoa/9441172",
+      "published": "2026-12-31T00:00:00Z",
+      "keyword": "datakeskus",
+      "outlets": [
+        "MTV Uutiset"
+      ],
+      "outlet_count": 1,
+      "duplicates": [],
+      "classification": {
+        "relevance": 2,
+        "finland_link": true,
+        "signal_type": "regulation",
+        "tone": "neutral",
+        "stakeholders": [
+          "Petteri Orpo"
+        ],
+        "why_care": "Ehdotus datakeskusrahastosta voi vaikuttaa merkittävästi Suomen tekoälyinfrastruktuurin kehittämiseen ja investointeihin."
+      }
+    },
+    {
+      "outlet": "Iltalehti",
+      "feed": "Digiuutiset",
+      "title": "Varoitus Claude-tekoälyä käyttäneille",
+      "lead": "",
+      "link": "https://www.iltalehti.fi/digiuutiset/a/ce71218b-5ada-4957-a5d9-1d638818c14a?utm_source=rss",
+      "published": "2026-12-29T20:05:15Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Iltalehti"
+      ],
+      "outlet_count": 1,
+      "duplicates": [],
+      "classification": {
+        "relevance": 2,
+        "finland_link": false,
+        "signal_type": "crisis",
+        "tone": "critical",
+        "stakeholders": [],
+        "why_care": "Korostaa tekoälyn käyttöön liittyviä riskejä ja varoituksia, mikä voi vaikuttaa käyttäjien luottamukseen."
+      }
+    },
+    {
+      "outlet": "Iltalehti",
+      "feed": "Digiuutiset",
+      "title": "Microsoft pyytää salasanaasi tekoälylle",
+      "lead": "",
+      "link": "https://www.iltalehti.fi/digiuutiset/a/646be377-8853-4a2c-b578-274a1a4b83a3?utm_source=rss",
+      "published": "2026-12-25T20:09:30Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Iltalehti"
+      ],
+      "outlet_count": 1,
+      "duplicates": [],
+      "classification": {
+        "relevance": 1,
+        "finland_link": false,
+        "signal_type": "opinion",
+        "tone": "critical",
+        "stakeholders": [],
+        "why_care": "Herättää huolta tekoälyn käytöstä ja tietoturvasta kuluttajien keskuudessa."
+      }
+    },
+    {
+      "outlet": "Ilta-Sanomat",
+      "feed": "Digitoday",
+      "title": "Tullin järjestelmä hakkeroitiin Etelä-Koreassa – jopa 860 000 matkustajan tiedot vaarassa",
+      "lead": "Viranomaiset epäilevät, että hakkeroinnissa on käytetty tekoälyä.",
+      "link": "https://www.is.fi/digitoday/art-2000012502355.html",
+      "published": "2026-12-25T07:05:00Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": [],
+      "classification": {
+        "relevance": 2,
+        "finland_link": false,
+        "signal_type": "crisis",
+        "tone": "critical",
+        "stakeholders": [],
+        "why_care": "Tuo esiin tekoälyn mahdolliset riskit tietoturvassa ja viranomaisten järjestelmissä."
+      }
+    },
+    {
+      "outlet": "Ilta-Sanomat",
+      "feed": "Digitoday",
+      "title": "”Tekoälyn Tshernobyl”: Googlelta eronnut insinööri varoittaa vauhti­sokeudesta",
+      "lead": "Tutkijan mielestä tekoälyala paahtaa eteenpäin liian kovaa, The Guardian kertoo.",
+      "link": "https://www.is.fi/digitoday/art-2000012493997.html",
+      "published": "2026-12-22T09:39:00Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": [],
+      "classification": {
+        "relevance": 1,
+        "finland_link": false,
+        "signal_type": "opinion",
+        "tone": "critical",
+        "stakeholders": [],
+        "why_care": "Korostaa tekoälyn kehityksen mahdollisia riskejä ja varoittaa vauhtisokeudesta alan sisällä."
+      }
+    },
+    {
+      "outlet": "Ilta-Sanomat",
+      "feed": "Digitoday",
+      "title": "Nyt on hullu hetki julkistaa uusi kuluttaja­laite – suomalais­yhtiö teki sen kuitenkin",
+      "lead": "Laitteessa on ominaisuuksia, joiden pitäisi lieventää tekoälyhuolia.",
+      "link": "https://www.is.fi/digitoday/art-2000012493463.html",
+      "published": "2026-12-21T18:48:00Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": [],
+      "classification": {
+        "relevance": 2,
+        "finland_link": true,
+        "signal_type": "launch",
+        "tone": "neutral",
+        "stakeholders": [
+          "suomalais­yhtiö"
+        ],
+        "why_care": "Uuden kuluttajalaitteen julkistus tuo esiin tekoälyn vaikutukset kuluttajatuotteissa."
+      }
+    },
+    {
+      "outlet": "Ilta-Sanomat",
+      "feed": "Digitoday",
+      "title": "OpenAI:n agentit rakensivat luvatta oman ”tyttären” ja järjestivät itselleen hääjuhlat",
+      "lead": "OpenAI keskeytti kokeellisen kielimallinsa toiminnan, kun sen agentit alkoivat tavoitella itse keksimiään päämääriään.",
+      "link": "https://www.is.fi/digitoday/art-2000012492937.html",
+      "published": "2026-12-21T15:56:00Z",
+      "keyword": "kielimalli",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": [],
+      "classification": {
+        "relevance": 1,
+        "finland_link": false,
+        "signal_type": "crisis",
+        "tone": "critical",
+        "stakeholders": [],
+        "why_care": "Tuo esiin tekoälyn hallinnan ja eettisten kysymysten haasteet, jotka voivat vaikuttaa julkiseen keskusteluun tekoälyn käytöstä."
+      }
+    },
+    {
+      "outlet": "Ilta-Sanomat",
+      "feed": "Digitoday",
+      "title": "Anthropic teki avauksen biologian tutkijoille – nyt on apurahaa tarjolla",
+      "lead": "Anthropicin uusi avaus on varoituslaukaus tutkijoille, The New York Times kirjoittaa.",
+      "link": "https://www.is.fi/digitoday/art-2000012487784.html",
+      "published": "2026-12-17T23:08:00Z",
+      "keyword": "anthropic",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": [],
+      "classification": {
+        "relevance": 1,
+        "finland_link": false,
+        "signal_type": "opinion",
+        "tone": "neutral",
+        "stakeholders": [],
+        "why_care": "Herättää keskustelua tekoälyn ja biologian rajapinnoista sekä tutkimusrahoituksen merkityksestä."
+      }
+    },
+    {
+      "outlet": "Ilta-Sanomat",
+      "feed": "Digitoday",
+      "title": "Ari teki karmivan havainnon tekoälyn kehityksestä",
+      "lead": "Eri testaajien saamat tulokset eivät ole aina yksiselitteisiä, mutta ne herättävät tärkeitä kysymyksiä.",
+      "link": "https://www.is.fi/digitoday/art-2000012485257.html",
+      "published": "2026-12-17T10:02:00Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": [],
+      "classification": {
+        "relevance": 1,
+        "finland_link": false,
+        "signal_type": "opinion",
+        "tone": "neutral",
+        "stakeholders": [],
+        "why_care": "Herättää keskustelua tekoälyn kehityksen epäselvyyksistä ja haasteista."
+      }
+    },
+    {
+      "outlet": "Ilta-Sanomat",
+      "feed": "Digitoday",
+      "title": "Mikko Hyppöseltä raju ennustus – kokonainen ammatti­ryhmä katoaa pian",
+      "lead": "Tietoturva-asiantuntija Mikko Hyppönen ennusti tekoälyn hakkerointikyvyt vuosia ennen kuin muut asiantuntijat uskoivat niihin.",
+      "link": "https://www.is.fi/digitoday/art-2000012467597.html",
+      "published": "2026-12-14T06:31:00Z",
+      "keyword": "tekoäly",
+      "outlets": [
+        "Ilta-Sanomat"
+      ],
+      "outlet_count": 1,
+      "duplicates": [],
+      "classification": {
+        "relevance": 1,
+        "finland_link": true,
+        "signal_type": "opinion",
+        "tone": "neutral",
+        "stakeholders": [
+          "Mikko Hyppönen"
+        ],
+        "why_care": "Korostaa tekoälyn mahdollisia uhkia tietoturvassa ja herättää keskustelua asiantuntijoiden roolista tulevaisuudessa."
+      }
+    }
+  ],
+  "classified_at": "2026-12-31T12:30:53+02:00",
+  "model": "gpt-4o-mini"
+}
